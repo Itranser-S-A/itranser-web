@@ -221,6 +221,39 @@
       background: rgba(255,255,255,0.1);
       transform: translateY(-2px);
     }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--primary);
+      backdrop-filter: blur(12px);
+      color: var(--accent, #22D3EE); text-decoration: none;
+      padding: 0.9rem 2.2rem; border-radius: 14px;
+      font-weight: 600; font-size: 1rem;
+      transition: all 0.3s;
+    }
+    .btn-secondary:hover {
+      background: rgba(8,145,178,0.15);
+      transform: translateY(-2px);
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 820px; margin: 0 auto;
+      display: flex; flex-direction: column; gap: 1rem;
+    }
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 1.4rem 1.6rem;
+      backdrop-filter: blur(12px);
+    }
+    .faq-item h3 {
+      font-size: 1.05rem; margin-bottom: 0.5rem; color: #fff;
+    }
+    .faq-item p {
+      color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;
+    }
 
     /* Floating mockup shapes */
     .hero-shapes {
@@ -539,7 +572,8 @@
   <h1>Software que impulsa<br><span class="gradient">tu negocio</span></h1>
   <p>Desarrollamos aplicaciones móviles, web y de escritorio. Soluciones completas de software a medida para empresas que quieren más.</p>
   <div class="hero-buttons">
-    <a href="#contacto" class="btn-primary">Empezar proyecto →</a>
+    <a href="/contacto.html?tipo=demo" class="btn-primary">Pedir demo de SelfStorage →</a>
+    <a href="/contacto.html?tipo=presupuesto" class="btn-secondary">Pedir presupuesto</a>
     <a href="#proyectos" class="btn-ghost">Ver nuestro trabajo</a>
   </div>
 </section>
@@ -694,15 +728,74 @@
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="why-us" id="preguntas">
+  <div class="why-us-inner">
+    <div class="section-title reveal">
+      <span class="overline">Preguntas frecuentes</span>
+      <h2>Dudas habituales</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <h3>¿Cuánto cuesta un software de gestión de trasteros?</h3>
+        <p>Depende del número de trasteros y de las funciones que necesites. Pídenos un presupuesto sin compromiso y te lo ajustamos a tu instalación.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>¿Funciona en web, móvil y escritorio?</h3>
+        <p>Sí. Desarrollamos en web, móvil (iOS y Android con Flutter) y escritorio, según lo que mejor encaje con tu operativa.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>¿Puedo reservar online 24/7 con SelfStorage?</h3>
+        <p>Sí. SelfStorage incluye planos interactivos, facturación, cobros y un portal de reservas online disponible 24/7 para tus clientes.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>¿Hacéis software a medida además de productos?</h3>
+        <p>Sí. Además de SelfStorage e Inmudata, desarrollamos software a medida: aplicaciones móviles, web y de escritorio, end-to-end.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cuánto cuesta un software de gestión de trasteros?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Depende del número de trasteros y de las funciones que necesites. Pídenos un presupuesto sin compromiso y te lo ajustamos a tu instalación." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Funciona en web, móvil y escritorio?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Desarrollamos en web, móvil (iOS y Android con Flutter) y escritorio, según lo que mejor encaje con tu operativa." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reservar online 24/7 con SelfStorage?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. SelfStorage incluye planos interactivos, facturación, cobros y un portal de reservas online disponible 24/7 para tus clientes." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hacéis software a medida además de productos?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Además de SelfStorage e Inmudata, desarrollamos software a medida: aplicaciones móviles, web y de escritorio, end-to-end." }
+    }
+  ]
+}
+</script>
+
 <!-- CONTACT -->
 <section class="contact" id="contacto">
   <div class="contact-inner reveal">
     <div style="margin-bottom:1rem"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg></div>
     <h2>¿Tienes un proyecto en mente?</h2>
     <p>Cuéntanos tu idea y la hacemos realidad. Sin compromiso, sin letras pequeñas.</p>
-    <a href="/contacto.html" class="btn-primary" style="font-size:1.1rem; padding:1rem 2.8rem">
-      Hablemos ✉️
-    </a>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center">
+      <a href="/contacto.html?tipo=demo" class="btn-primary">Pedir demo de SelfStorage →</a>
+      <a href="/contacto.html?tipo=presupuesto" class="btn-secondary">Pedir presupuesto</a>
+    </div>
   </div>
 </section>
 
