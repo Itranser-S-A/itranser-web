@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On-premises AI for business — Installed on your own server, from €4,000 | Itranser</title>
+  <meta name="description" content="Artificial intelligence installed in your own company: a DGX/GPU server with LiteLLM and vLLM, local text and vision models (Qwen 3.6 35B), image generation (SDXL) and video (LTX). Your data never leaves your company. OpenAI-compatible API. From €4,000.">
+  <meta name="keywords" content="on-premises AI, local AI for business, private AI server, vLLM, LiteLLM, DGX, AI data privacy, self-hosted AI">
+  <link rel="canonical" href="https://www.itranser.com/en/ia-local/">
+  <link rel="alternate" hreflang="es" href="https://www.itranser.com/ia-local/">
+  <link rel="alternate" hreflang="en" href="https://www.itranser.com/en/ia-local/">
+  <link rel="alternate" hreflang="x-default" href="https://www.itranser.com/ia-local/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a2540'/%3E%3Ctext x='50' y='58' font-size='54' text-anchor='middle' fill='%23ffffff' font-family='Arial, Helvetica, sans-serif'%3EI%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Itranser">
+  <meta property="og:title" content="On-premises AI for business — from €4,000">
+  <meta property="og:description" content="Your own AI, installed in your company: text, vision, image and video with local models. Your data never leaves your server. OpenAI-compatible API.">
+  <meta property="og:url" content="https://www.itranser.com/en/ia-local/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:image" content="https://www.itranser.com/assets/itranser-logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="On-premises AI for business — from €4,000">
+  <meta name="twitter:description" content="AI installed on your own server: text, vision, images and video. Your data never leaves your company.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "On-premises AI for business",
+    "serviceType": "On-premises AI installation on client-owned servers",
+    "provider": {
+      "@type": "Organization",
+      "name": "Itranser — Informática de Transportes y Servicios, S.A.U.",
+      "url": "https://www.itranser.com/"
+    },
+    "areaServed": "ES",
+    "description": "Installation of an AI system inside the client's own company: a DGX/GPU server with LiteLLM and vLLM, local text and multimodal vision models (Qwen 3.6 35B), image generation (SDXL) and video generation (LTX). All data is processed entirely on the client's hardware, never leaving the company. OpenAI-compatible API (/v1). Includes installation, model setup, API and training.",
+    "offers": {
+      "@type": "Offer",
+      "price": "4000",
+      "priceCurrency": "EUR",
+      "description": "Installation from €4,000"
+    }
+  }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+    :root {
+      --primary: #0891B2;
+      --primary-light: #22D3EE;
+      --secondary: #06B6D4;
+      --secondary-light: #67E8F9;
+      --accent: #0E7490;
+      --accent-light: #A5F3FC;
+      --dark: #0B0D17;
+      --darker: #060810;
+      --card-bg: rgba(255,255,255,0.03);
+      --card-border: rgba(255,255,255,0.06);
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --glass-bg: rgba(255,255,255,0.05);
+      --glass-border: rgba(255,255,255,0.1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--darker);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    .bg-mesh { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+    .bg-mesh .orb {
+      position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.4;
+      animation: orbFloat 20s ease-in-out infinite;
+    }
+    .bg-mesh .orb:nth-child(1) {
+      width: 600px; height: 600px; top: -10%; left: -10%;
+      background: radial-gradient(circle, rgba(8,145,178,0.5), transparent 70%);
+    }
+    .bg-mesh .orb:nth-child(2) {
+      width: 500px; height: 500px; top: 40%; right: -10%;
+      background: radial-gradient(circle, rgba(6,182,212,0.4), transparent 70%);
+      animation-delay: -7s;
+    }
+    .bg-mesh .orb:nth-child(3) {
+      width: 400px; height: 400px; bottom: -5%; left: 30%;
+      background: radial-gradient(circle, rgba(244,63,94,0.3), transparent 70%);
+      animation-delay: -14s;
+    }
+    @keyframes orbFloat {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(60px, -40px) scale(1.1); }
+      66% { transform: translate(-30px, 50px) scale(0.95); }
+    }
+
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 100;
+      background: rgba(6,8,16,0.7);
+      backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid var(--glass-border);
+      padding: 0.9rem 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    nav .logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+    nav .logo img {
+      height: 60px; width: auto; object-fit: contain;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #22D3EE, #0891B2, #0E7490);
+      padding: 2px;
+    }
+    nav .links { display: flex; gap: 0.5rem; align-items: center; }
+    nav .links a {
+      color: var(--text-muted); text-decoration: none;
+      padding: 0.4rem 1rem; border-radius: 8px;
+      font-size: 0.9rem; font-weight: 500;
+      transition: all 0.3s;
+    }
+    nav .links a:hover { color: #fff; background: rgba(255,255,255,0.06); }
+    nav .lang-switch {
+      display: inline-flex; align-items: center;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 999px; overflow: hidden;
+      font-size: 0.78rem; font-weight: 700;
+      margin-left: 0.75rem;
+    }
+    nav .lang-switch span, nav .lang-switch a { padding: 0.28rem 0.75rem; letter-spacing: 0.5px; }
+    nav .lang-switch span { color: var(--secondary-light); background: rgba(8,145,178,0.18); }
+    nav .lang-switch a { color: var(--text-muted); text-decoration: none; }
+    nav .lang-switch a:hover { color: #fff; background: rgba(255,255,255,0.08); }
+
+    .reveal {
+      opacity: 0; transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    .hero {
+      min-height: 85vh; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center;
+      padding: 8rem 2rem 4rem; position: relative;
+    }
+    .hero .badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(12px);
+      border-radius: 999px; padding: 0.5rem 1.5rem;
+      font-size: 0.85rem; color: var(--secondary-light);
+      margin-bottom: 2rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 6vw, 4.2rem);
+      font-weight: 900; line-height: 1.08;
+      margin-bottom: 1.5rem; letter-spacing: -1.5px;
+    }
+    .hero h1 .gradient {
+      background: linear-gradient(135deg, var(--primary-light), var(--secondary-light), var(--accent-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      font-size: 1.2rem; color: var(--text-muted);
+      max-width: 680px; margin-bottom: 2rem;
+    }
+    .hero .price-note {
+      font-size: 0.95rem; color: var(--text-muted); margin-bottom: 3rem;
+    }
+    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: linear-gradient(135deg, var(--primary), #0E7490);
+      color: #fff; text-decoration: none;
+      padding: 0.9rem 2.2rem; border-radius: 14px;
+      font-weight: 700; font-size: 1rem;
+      transition: all 0.3s; border: none; cursor: pointer;
+      box-shadow: 0 4px 25px rgba(8,145,178,0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 40px rgba(8,145,178,0.5); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--primary);
+      backdrop-filter: blur(12px);
+      color: var(--accent-light); text-decoration: none;
+      padding: 0.9rem 2.2rem; border-radius: 14px;
+      font-weight: 600; font-size: 1rem;
+      transition: all 0.3s;
+    }
+    .btn-secondary:hover { background: rgba(8,145,178,0.15); transform: translateY(-2px); }
+
+    .section-title { text-align: center; margin-bottom: 4rem; }
+    .section-title .overline {
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 3px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, var(--primary-light), var(--secondary));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 0.75rem; display: block;
+    }
+    .section-title h2 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800; letter-spacing: -1px;
+    }
+
+    .section { padding: 6rem 2rem; max-width: 1200px; margin: 0 auto; }
+    .section-alt {
+      padding: 6rem 2rem;
+      background: rgba(255,255,255,0.01);
+      border-top: 1px solid var(--card-border);
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--glass-bg);
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(16px);
+      border-radius: 20px;
+      padding: 2.2rem 2rem;
+      transition: all 0.4s cubic-bezier(0.16,1,0.3,1);
+    }
+    .card:hover { transform: translateY(-8px); border-color: rgba(8,145,178,0.25); }
+    .card .icon-wrap {
+      width: 56px; height: 56px; border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.6rem; margin-bottom: 1.2rem;
+      color: var(--primary-light);
+      background: rgba(8,145,178,0.15);
+    }
+    .card h3 { margin-bottom: 0.6rem; font-size: 1.15rem; font-weight: 700; }
+    .card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; }
+
+    .tech-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+    .tech-item {
+      display: flex; align-items: center; gap: 0.6rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 8px; padding: 0.7rem 1.3rem;
+      font-size: 0.9rem; font-weight: 600;
+    }
+
+    .contact { padding: 6rem 2rem; text-align: center; }
+    .contact-inner {
+      max-width: 600px; margin: 0 auto;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 28px;
+      padding: 4rem 3rem;
+    }
+    .contact h2 { font-size: 2rem; margin-bottom: 0.75rem; font-weight: 800; }
+    .contact p { color: var(--text-muted); margin-bottom: 2.5rem; }
+
+    footer {
+      text-align: center;
+      padding: 3rem 2rem;
+      margin-top: 4rem;
+      border-top: 1px solid var(--card-border);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      background: rgba(10, 18, 30, 0.6);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { color: #fff; }
+
+    @media (max-width: 768px) {
+      nav { padding: 0.8rem 1.2rem; }
+      nav .links a { font-size: 0.8rem; padding: 0.3rem 0.6rem; }
+      .hero { padding: 7rem 1.5rem 3rem; }
+      .contact-inner { padding: 2.5rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="bg-mesh">
+  <div class="orb"></div>
+  <div class="orb"></div>
+  <div class="orb"></div>
+</div>
+
+<nav>
+  <a href="/" class="logo"><img src="/assets/itranser-logo.png" alt="Itranser"></a>
+  <div class="links">
+    <a href="/en/#services">Services</a>
+    <a href="/en/#projects">Projects</a>
+    <a href="/en/contact.html">Contact</a>
+    <div class="lang-switch" aria-label="Idioma">
+      <a href="/ia-local/" hreflang="es" lang="es" rel="alternate">ES</a>
+      <span aria-current="true">EN</span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">✦ AI in your company · No cloud · Your data, your machine</div>
+  <h1>Your own AI, in your company.<br><span class="gradient">From €4,000</span></h1>
+  <p>We install a complete artificial intelligence system inside your company: text, document and image understanding, image generation and video. Everything runs on your own hardware.</p>
+  <p class="price-note">Installation price from €4,000. Required hardware is detailed in the quotation.</p>
+  <div class="hero-buttons">
+    <a href="/en/contact.html?tipo=proyecto" class="btn-primary">Request a demo →</a>
+    <a href="/en/contact.html?tipo=presupuesto" class="btn-secondary">Request a quote</a>
+  </div>
+</section>
+
+<!-- VENTAJAS -->
+<section class="section" id="ventajas">
+  <div class="section-title reveal">
+    <span class="overline">Advantages</span>
+    <h2>Why a local AI</h2>
+  </div>
+  <div class="grid">
+    <div class="card reveal">
+      <div class="icon-wrap">🔒</div>
+      <h3>Total privacy</h3>
+      <p>Your data never leaves the company: documents, images and conversations are processed entirely on your own hardware. Nothing is sent to third-party services.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">💶</div>
+      <h3>No per-token subscriptions</h3>
+      <p>No paying an external provider for every token consumed. Once installed, the system runs on your own resources.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">🏢</div>
+      <h3>On your own machine</h3>
+      <p>The system runs on a DGX/GPU server inside your company. You control the system, the models and the data, like any other internal server.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ INCLUYE -->
+<section class="section-alt" id="incluye">
+  <div class="section-title reveal">
+    <span class="overline">What's included</span>
+    <h2>A complete installation, ready to work</h2>
+  </div>
+  <div class="grid">
+    <div class="card reveal">
+      <div class="icon-wrap">⚙️</div>
+      <h3>Installation</h3>
+      <p>Deployment on a DGX/GPU server in your company, with vLLM as the inference engine and LiteLLM as the unified gateway.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">🧠</div>
+      <h3>Text and vision models</h3>
+      <p>A local multimodal text and vision model (Qwen 3.6 35B) for chat, document and image analysis, and internal agents.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">🎨</div>
+      <h3>Images and video</h3>
+      <p>Image generation with SDXL and video generation with LTX, for marketing material and internal content without relying on external services.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">🔌</div>
+      <h3>OpenAI-compatible API</h3>
+      <p>The system exposes an OpenAI-compatible API (/v1): your current applications and tools can connect without changes.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">🎓</div>
+      <h3>Training</h3>
+      <p>Training for your team so you get value from day one: chat, document understanding, content generation and internal agents.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="section" id="tecnologia">
+  <div class="section-title reveal">
+    <span class="overline">Technology</span>
+    <h2>The same kind of system we run ourselves</h2>
+  </div>
+  <div class="tech-grid reveal">
+    <div class="tech-item">NVIDIA DGX / GPU</div>
+    <div class="tech-item">vLLM</div>
+    <div class="tech-item">LiteLLM</div>
+    <div class="tech-item">Qwen 3.6 35B (texto y visión)</div>
+    <div class="tech-item">SDXL (imágenes)</div>
+    <div class="tech-item">LTX (vídeo)</div>
+    <div class="tech-item">API OpenAI /v1</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contacto">
+  <div class="contact-inner reveal">
+    <h2>Want AI inside your company?</h2>
+    <p>Tell us what you need and we will prepare a demo and a tailored quotation.</p>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center">
+      <a href="/en/contact.html?tipo=proyecto" class="btn-primary">Request a demo →</a>
+      <a href="/en/contact.html?tipo=presupuesto" class="btn-secondary">Request a quote</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Informática de Transportes y Servicios, S.A.U. — Todos los derechos reservados.</p>
+  <p style="margin-top:0.5rem;"><a href="/en/privacy-policy.html">Privacy Policy</a> · <a href="/en/cookies-policy.html">Cookies Policy</a> · <a href="/en/legal-notice.html">Legal notice</a></p>
+</footer>
+
+<script>
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => observer.observe(el));
+</script>
+
+<!-- Cookie consent banner (RGPD) -->
+<div id="cookie-banner" role="region" aria-label="Cookie notice" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#0B0D17;box-shadow:0 -4px 24px rgba(0,0,0,.35);padding:14px 20px;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+    <p style="flex:1;min-width:240px;margin:0;font-size:.85rem;line-height:1.5;color:#F1F5F9;">🍪 Utilizamos strictly technical cookies and local storage (to remember your choice about this notice). We do not use tracking, analytics or advertising cookies. <a href="/en/cookies-policy.html" style="color:#67E8F9;text-decoration:underline;">Más información</a></p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button type="button" id="cookie-accept" style="background:#0891B2;color:#fff;border:none;padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Accept</button>
+      <button type="button" id="cookie-reject" style="background:transparent;color:#94A3B8;border:1px solid rgba(148,163,184,.35);padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Reject</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('cookie-banner');
+  function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  if (!stored('cookieConsent') && !stored('cookies_accepted')) { b.style.display = 'block'; }
+  function decide(v) {
+    try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+    b.style.display = 'none';
+  }
+  document.getElementById('cookie-accept').addEventListener('click', function () { decide('accepted'); });
+  document.getElementById('cookie-reject').addEventListener('click', function () { decide('rejected'); });
+})();
+</script>
+
+</body>
+</html>

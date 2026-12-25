@@ -49,6 +49,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.itranser.com/ia-local/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.itranser.com/ia-local/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itranser.com/en/ia-local/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itranser.com/ia-local/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.itranser.com/en/ia-local/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.itranser.com/ia-local/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itranser.com/en/ia-local/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itranser.com/ia-local/"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.itranser.com/selfstorage/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.itranser.com/selfstorage/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.itranser.com/en/selfstorage/"/>
