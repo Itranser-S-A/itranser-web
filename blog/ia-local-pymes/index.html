@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="KlR23RMetZ2zNegHn8a3h_UUD_3PLDxKa7RjBF82U0Q" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA local para PYMEs: qué es y por qué tiene sentido en tu empresa (2026) — Itranser</title>
+  <meta name="description" content="Qué es la IA local para PYMEs, cómo funciona un sistema instalado en tu propia empresa (vLLM + LiteLLM, modelos de texto y visión, imágenes y vídeo) y qué ventajas tiene frente a la nube: tus datos no salen de la empresa.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.itranser.com/blog/ia-local-pymes/">
+  <link rel="alternate" hreflang="es" href="https://www.itranser.com/blog/ia-local-pymes/">
+  <link rel="alternate" hreflang="x-default" href="https://www.itranser.com/blog/ia-local-pymes/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a2540'/%3E%3Ctext x='50' y='58' font-size='54' text-anchor='middle' fill='%23ffffff' font-family='Arial, Helvetica, sans-serif'%3EI%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Itranser">
+  <meta property="og:title" content="IA local para PYMEs: qué es y por qué tiene sentido en tu empresa (2026)">
+  <meta property="og:description" content="Qué es la IA local, cómo funciona un sistema instalado en tu propia empresa y qué ventajas tiene frente a la nube: tus datos no salen de la empresa.">
+  <meta property="og:url" content="https://www.itranser.com/blog/ia-local-pymes/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://www.itranser.com/assets/itranser-logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="IA local para PYMEs: qué es y por qué tiene sentido en tu empresa (2026)">
+  <meta name="twitter:description" content="Qué es la IA local y qué ventajas tiene frente a la nube: tus datos no salen de la empresa.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "IA local para PYMEs: qué es y por qué tiene sentido en tu empresa (2026)",
+    "description": "Qué es la IA local para PYMEs, cómo funciona un sistema instalado en tu propia empresa y qué ventajas tiene frente a la nube.",
+    "inLanguage": "es",
+    "datePublished": "2026-12-25",
+    "author": { "@type": "Organization", "name": "Itranser" },
+    "publisher": { "@type": "Organization", "name": "Itranser" },
+    "mainEntityOfPage": "https://www.itranser.com/blog/ia-local-pymes/"
+  }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+    :root {
+      --primary: #0891B2;
+      --primary-light: #22D3EE;
+      --secondary: #06B6D4;
+      --accent: #0E7490;
+      --accent-light: #A5F3FC;
+      --card-border: rgba(255,255,255,0.06);
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --glass-border: rgba(255,255,255,0.1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #060810;
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .bg-mesh { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+    .bg-mesh .orb {
+      position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.35;
+      animation: float 12s ease-in-out infinite;
+    }
+    .bg-mesh .orb:nth-child(1) { width: 500px; height: 500px; background: var(--primary); top: -15%; left: -10%; }
+    .bg-mesh .orb:nth-child(2) { width: 400px; height: 400px; background: var(--secondary); bottom: -10%; right: -10%; animation-delay: -4s; }
+    .bg-mesh .orb:nth-child(3) { width: 300px; height: 300px; background: var(--accent); top: 40%; left: 55%; animation-delay: -8s; }
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(30px, -30px) scale(1.05); }
+    }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1rem 5%;
+      background: rgba(6, 8, 16, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--card-border);
+    }
+    nav .logo img { height: 34px; display: block; }
+    nav .links { display: flex; align-items: center; gap: 2rem; }
+    nav .links a { color: var(--text-muted); text-decoration: none; font-size: .92rem; font-weight: 500; transition: color .2s; }
+    nav .links a:hover { color: var(--text); }
+
+    main { flex: 1; width: 100%; max-width: 760px; margin: 0 auto; padding: 8rem 1.5rem 4rem; }
+
+    .page-head { text-align: center; margin-bottom: 2.5rem; }
+    .overline {
+      display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--primary-light); margin-bottom: .75rem;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; line-height: 1.25; letter-spacing: -.02em; }
+    .page-head .meta { color: var(--text-muted); margin-top: .75rem; font-size: .9rem; }
+    .gradient {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    article { font-size: 1.02rem; }
+    article h2 { font-size: 1.45rem; font-weight: 700; margin: 2.5rem 0 1rem; letter-spacing: -.01em; }
+    article p { color: var(--text); margin-bottom: 1.1rem; }
+    article p.lead { color: var(--text-muted); font-size: 1.12rem; }
+    article ul { margin: 0 0 1.1rem 1.4rem; }
+    article li { margin-bottom: .5rem; }
+
+    .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2.5rem 0 1rem; }
+    .btn-cta {
+      display: inline-flex; align-items: center; justify-content: center;
+      text-decoration: none; font-family: inherit; font-size: 1rem; font-weight: 700;
+      padding: .95rem 1.5rem; border-radius: 12px; transition: transform .2s, box-shadow .2s;
+      text-align: center;
+    }
+    .btn-cta.demo {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #fff; box-shadow: 0 4px 20px rgba(8, 145, 178, 0.35);
+    }
+    .btn-cta.servicio {
+      background: transparent; color: var(--accent-light);
+      border: 1px solid var(--glass-border);
+    }
+    .btn-cta:hover { transform: translateY(-2px); }
+    .btn-cta.demo:hover { box-shadow: 0 8px 28px rgba(8, 145, 178, 0.45); }
+    .btn-cta.servicio:hover { border-color: var(--primary); }
+
+    .disclaimer { margin-top: 1.5rem; font-size: .82rem; color: var(--text-muted); line-height: 1.6; }
+
+    .back-home { display: inline-block; margin-top: 2rem; color: var(--text-muted); text-decoration: none; font-size: .9rem; }
+    .back-home:hover { color: var(--primary-light); }
+
+    footer {
+      text-align: center; padding: 2rem 1.5rem; margin-top: auto;
+      border-top: 1px solid var(--card-border);
+      font-size: .85rem; color: var(--text-muted);
+    }
+    footer a { color: var(--text-muted); text-decoration: none; }
+    footer a:hover { color: var(--primary-light); }
+
+    @media (max-width: 640px) {
+      nav { padding: .8rem 1.25rem; }
+      nav .links { gap: 1rem; }
+      .cta-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="bg-mesh">
+  <div class="orb"></div>
+  <div class="orb"></div>
+  <div class="orb"></div>
+</div>
+
+<nav>
+  <a href="/" class="logo" aria-label="Itranser — Inicio"><img src="/assets/itranser-logo.png" alt="Itranser"></a>
+  <div class="links">
+    <a href="/">Inicio</a>
+    <a href="/contacto.html">Contacto</a>
+  </div>
+</nav>
+
+<main>
+  <div class="page-head">
+    <span class="overline">Blog · IA local</span>
+    <h1>IA local para PYMEs:<br><span class="gradient">qué es y por qué tiene sentido en tu empresa</span></h1>
+    <p class="meta">25 de diciembre de 2026 · Lectura: 5 min</p>
+  </div>
+
+  <article>
+    <p class="lead">Cuando hablamos de inteligencia artificial en una PYME, lo habitual es pensar en servicios de nube: suscripciones por token, datos que viajan a terceros y facturas que crecen con el uso. Existe otra forma de hacerlo: instalar la IA en tu propia empresa, sobre tu propio hardware. Así trabaja nuestra <a href="/ia-local/" style="color:var(--primary-light);">solución de IA local</a>, y en este artículo explicamos qué es, cómo funciona y para qué sirve.</p>
+
+    <h2>Qué es la IA local</h2>
+    <p>Una IA local es un sistema completo de inteligencia artificial que se instala en un servidor dentro de tu propia empresa. Nada de cuentas en servicios externos: los modelos — de texto y visión multimodal, generación de imágenes y generación de vídeo — se ejecutan sobre hardware dedicado que pertenece a la empresa.</p>
+    <p>La consecuencia más importante es de privacidad: documentos, imágenes y conversaciones se procesan íntegramente en tu equipo. Nada viaja a la nube ni a servicios de terceros.</p>
+
+    <h2>Cómo funciona por dentro</h2>
+    <p>Un sistema de IA local bien montado tiene tres capas:</p>
+    <ul>
+      <li><strong>Hardware dedicado.</strong> Un servidor de IA dentro de la empresa. En nuestro caso trabajamos con NVIDIA DGX Spark como opción de alta gama y con plataformas AMD Strix Halo como punto de entrada más accesible, según el presupuesto y el caso de uso.</li>
+      <li><strong>Motor de inferencia.</strong> vLLM sirve los modelos y gestiona las peticiones de todo el equipo.</li>
+      <li><strong>Puerta de entrada unificada.</strong> LiteLLM centraliza el acceso y expone una API compatible con OpenAI (/v1). Eso significa que las herramientas y aplicaciones que tu empresa ya utiliza pueden conectarse sin cambios.</li>
+    </ul>
+
+    <h2>Para qué sirve en una PYME</h2>
+    <ul>
+      <li><strong>Chat y análisis de documentos:</strong> contratos, facturas, informes e imágenes consultados por una IA que nunca envía esos documentos fuera de la empresa.</li>
+      <li><strong>Agentes internos:</strong> automatizaciones que trabajan con tu información — reservas, incidencias, reporting — sin depender de servicios externos.</li>
+      <li><strong>Generación de imágenes y vídeo:</strong> material de marketing y contenido interno producido con modelos locales.</li>
+      <li><strong>Desarrollo:</strong> tu equipo puede programar sobre su propia IA — agentes, aplicaciones internas, automatizaciones — o nosotros podemos construir para ti la aplicación a medida que necesites, ejecutada sobre esa misma IA.</li>
+    </ul>
+
+    <h2>IA local frente a servicios en la nube</h2>
+    <p>La diferencia clave no está en las capacidades sino en el control. Con un servicio en la nube pagas por cada token consumido y tus datos pasan por terceros. Con una IA local, una vez instalada, el sistema trabaja con los recursos de la propia empresa: sin suscripciones por token, sin enviar información fuera, y con tú al mando del sistema, los modelos y los datos.</p>
+    <p>A cambio exige una inversión inicial: hardware dedicado e instalación profesional. No prometemos que funcione en cualquier ordenador — el hardware necesario se detalla en un presupuesto a medida, y por eso la opción recomendada se decide tras conocer tu caso de uso.</p>
+
+    <h2>Por qué ahora</h2>
+    <p>Hasta hace poco, montar un sistema así era cosa de grandes empresas. El hardware de IA ha bajado de tamaño sin bajar de prestaciones: hoy un servidor de IA cabe en una mesa y da servicio a todo el equipo. Para una PYME que maneja documentos sensibles — clientes, nóminas, contratos — tener una IA que trabaja solo con datos que no salen de la empresa dejó de ser un lujo.</p>
+
+    <h2>Cómo empezar</h2>
+    <p>En Itranser instalamos el sistema completo: hardware, modelos, API y formación para tu equipo. La instalación parte de 4.000&nbsp;€ y el hardware se detalla en el presupuesto. Si quieres verlo funcionando, <a href="/ia-local/" style="color:var(--primary-light);">conoce el servicio de IA local</a> o pide una demo sin compromiso.</p>
+
+    <div class="cta-grid">
+      <a class="btn-cta demo" href="/contacto.html?tipo=proyecto">Pedir demo</a>
+      <a class="btn-cta servicio" href="/contacto.html?tipo=presupuesto">Pedir presupuesto</a>
+    </div>
+
+    <p class="disclaimer">Este artículo describe la tecnología de IA local en términos generales y las características del servicio de IA local de Itranser. No incluye casos de cliente ni cifras de terceros. La instalación parte de 4.000&nbsp;€; el hardware necesario se detalla en el presupuesto.</p>
+  </article>
+
+  <a href="/" class="back-home">← Volver al inicio</a>
+</main>
+
+<footer>
+  <p>© 2026 Informática de Transportes y Servicios, S.A.U. — Todos los derechos reservados.</p>
+  <p style="margin-top:0.5rem;"><a href="/politica-privacidad.html">Política de Privacidad</a> · <a href="/politica-cookies.html">Política de Cookies</a> · <a href="/aviso-legal.html">Aviso legal</a></p>
+</footer>
+
+<!-- Cookie consent banner (RGPD) -->
+<div id="cookie-banner" role="region" aria-label="Aviso de cookies" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#0B0D17;box-shadow:0 -4px 24px rgba(0,0,0,.35);padding:14px 20px;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+    <p style="flex:1;min-width:240px;margin:0;font-size:.85rem;line-height:1.5;color:#F1F5F9;">🍪 Utilizamos exclusivamente cookies y almacenamiento local de carácter técnico (guardar tu elección sobre este aviso). No usamos cookies de seguimiento, analítica ni publicidad. <a href="/politica-cookies.html" style="color:#67E8F9;text-decoration:underline;">Más información</a></p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button type="button" id="cookie-accept" style="background:#0891B2;color:#fff;border:none;padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Aceptar</button>
+      <button type="button" id="cookie-reject" style="background:transparent;color:#94A3B8;border:1px solid rgba(148,163,184,.35);padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Rechazar</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('cookie-banner');
+  function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  if (!stored('cookieConsent') && !stored('cookies_accepted')) { b.style.display = 'block'; }
+  function decide(v) {
+    try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+    b.style.display = 'none';
+  }
+  document.getElementById('cookie-accept').addEventListener('click', function () { decide('accepted'); });
+  document.getElementById('cookie-reject').addEventListener('click', function () { decide('rejected'); });
+})();
+</script>
+
+</body>
+</html>

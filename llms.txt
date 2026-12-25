@@ -25,6 +25,7 @@ Flutter, React, Node.js, PocketBase, TypeScript, HTML/CSS, MySQL, SQLite, Figma,
 - [Inmudata (Spanish)](https://www.itranser.com/inmudata/) · [Inmudata (English)](https://www.itranser.com/en/inmudata/)
 - [Glup-Glup (Spanish)](https://www.itranser.com/glup-glup/) · [Glup-Glup (English)](https://www.itranser.com/en/glup-glup/)
 - [On-premises AI (Spanish)](https://www.itranser.com/ia-local/) · [On-premises AI (English)](https://www.itranser.com/en/ia-local/)
+- [Blog: Local AI for SMEs (Spanish)](https://www.itranser.com/blog/ia-local-pymes/)
 - [Privacy Policy (Spanish)](https://www.itranser.com/politica-privacidad.html) · [Privacy Policy (English)](https://www.itranser.com/en/privacy-policy.html)
 - [Legal Notice (Spanish)](https://www.itranser.com/aviso-legal.html) · [Legal Notice (English)](https://www.itranser.com/en/legal-notice.html)
 
