@@ -290,6 +290,10 @@
     submitBtn.disabled = true;
     submitBtn.textContent = 'Enviando…';
 
+    var webUrl = document.getElementById('g-web').value; // honeypot (vacío si humano)
+    var empresa = document.getElementById('g-empresa').value.trim();
+    var centro = document.getElementById('g-centro').value.trim();
+
     var finishOk = function () {
       form.reset();
       dlBlock.classList.add('visible');
@@ -301,17 +305,31 @@
         : 'No hemos podido registrar tu solicitud. Inténtalo de nuevo en unos minutos.');
     };
 
-    var record = {
-      nombre: document.getElementById('g-nombre').value.trim(),
-      email: document.getElementById('g-email').value.trim(),
+    var nombre = document.getElementById('g-nombre').value.trim();
+    var email = document.getElementById('g-email').value.trim();
+
+    // 1) Registro de la descarga, igual que los contactos: misma colección mensajes_contacto
+    var contactoRecord = {
+      nombre: nombre,
+      email: email,
+      mensaje: 'Descarga de la guía "10 errores al gestionar un centro de trasteros en Excel".\n\nEmpresa: ' + empresa + '\nCentro: ' + centro,
+      interes: ['otro'],
+      consent: true,
+      web_url: webUrl
+    };
+
+    // 2) Prueba de consentimiento LSSI (se mantiene como hasta ahora)
+    var consentRecord = {
+      nombre: nombre,
+      email: email,
       origen: 'guia',
-      empresa: document.getElementById('g-empresa').value.trim(),
-      centro: document.getElementById('g-centro').value.trim(),
+      empresa: empresa,
+      centro: centro,
       texto: 'Quiero recibir novedades y ofertas de Itranser por email. Puedo darme de baja cuando quiera.'
     };
 
-    var post = function () {
-      return fetch('https://webforms.pockethost.io/api/collections/consentimientos_newsletter/records', {
+    var post = function (collection, record) {
+      return fetch('https://webforms.pockethost.io/api/collections/' + collection + '/records', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(record)
@@ -323,17 +341,23 @@
     try {
       withIp = fetch('https://api.ipify.org?format=json', { signal: AbortSignal.timeout(3000) })
         .then(function (r) { return r.ok ? r.json() : {}; })
-        .then(function (d) { if (d && d.ip) { record.ip = d.ip; } })
+        .then(function (d) { if (d && d.ip) { consentRecord.ip = d.ip; } })
         .catch(function () {});
     } catch (err) { /* sin IP, no bloquea */ }
 
-    withIp.then(post)
+    withIp
+      .then(function () { return post('mensajes_contacto', contactoRecord); })
       .then(function (res) {
-        if (res.status === 200 || res.status === 201) { finishOk(); }
-        else if (res.status === 429) { finishErr(true); }
-        else { finishErr(false); }
+        if (res.status === 429) { throw { rate: true }; }
+        if (res.status !== 200 && res.status !== 201) { throw {}; }
+        return post('consentimientos_newsletter', consentRecord);
       })
-      .catch(function () { finishErr(false); })
+      .then(function (res) {
+        if (res.status === 429) { throw { rate: true }; }
+        if (res.status !== 200 && res.status !== 201) { throw {}; }
+        finishOk();
+      })
+      .catch(function (e) { finishErr(e && e.rate); })
       .then(function () {
         submitBtn.disabled = false;
         submitBtn.textContent = 'Enviar y descargar la guía ⬇️';
