@@ -278,12 +278,16 @@
             <input type="checkbox" id="f-consent" name="consent" required>
             <label for="f-consent" style="margin:0; font-weight:400;">He leído y acepto la <a href="/politica-privacidad.html">Política de Privacidad</a>. *</label>
           </div>
+          <div class="consent-row" style="margin-top:.75rem;">
+            <input type="checkbox" id="f-newsletter" name="newsletter">
+            <label for="f-newsletter" style="margin:0; font-weight:400;">Quiero recibir novedades y ofertas de Itranser por email. Puedo darme de baja cuando quiera. <span class="optional">(opcional)</span></label>
+          </div>
         </div>
       </div>
       <button type="submit" class="btn-primary" id="f-submit">Enviar mensaje ✉️</button>
       <div class="form-status" id="f-status" role="status" aria-live="polite"></div>
       <p class="rgpd-note">
-        Solo usaremos tus datos para atender tu solicitud: no se emplearán para publicidad ni comunicaciones comerciales y se eliminarán una vez atendido tu mensaje. Más detalles en nuestra <a href="/politica-privacidad.html">Política de Privacidad</a>.
+        Usaremos tus datos para atender tu solicitud y se eliminarán una vez atendido tu mensaje. Solo si marcas la casilla de novedades, además conservaremos tu email para enviarte comunicaciones comerciales de Itranser, con enlace de baja en cada envío. Más detalles en nuestra <a href="/politica-privacidad.html">Política de Privacidad</a>.
       </p>
     </form>
   </div>
@@ -385,6 +389,39 @@
       if (res.status === 200 || res.status === 201) { return Promise.resolve(); }
       if (res.status === 429) { throw new Error('rate'); }
       throw new Error('bad');
+    })
+    .then(function () {
+      // Consentimiento de novedades: solo si la casilla está marcada
+      var nl = document.getElementById('f-newsletter');
+      if (nl && nl.checked) {
+        var consentRec = {
+          nombre: payload.nombre,
+          email: payload.email,
+          origen: 'contacto',
+          texto: 'Quiero recibir novedades y ofertas de Itranser por email. Puedo darme de baja cuando quiera.'
+        };
+        var saveConsent = function () {
+          return fetch('https://webforms.pockethost.io/api/collections/consentimientos_newsletter/records', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(consentRec)
+          });
+        };
+        return new Promise(function (resolve) {
+          var done = false;
+          var finish = function () { if (!done) { done = true; resolve(); } };
+          try {
+            fetch('https://api.ipify.org?format=json', { signal: AbortSignal.timeout(3000) })
+              .then(function (r) { return r.ok ? r.json() : {}; })
+              .then(function (d) { if (d && d.ip) { consentRec.ip = d.ip; } })
+              .catch(function () {})
+              .then(saveConsent).catch(function () {}).then(finish);
+            setTimeout(finish, 6000); // nunca bloquear la demo por el opt-in
+          } catch (e) {
+            saveConsent().catch(function () {}).then(finish);
+          }
+        });
+      }
     })
     .then(function () {
       form.reset();

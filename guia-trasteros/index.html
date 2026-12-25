@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="KlR23RMetZ2zNegHn8a3h_UUD_3PLDxKa7RjBF82U0Q" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía gratuita: 10 errores al gestionar un centro de trasteros en Excel — Itranser</title>
+  <meta name="description" content="Descarga gratis la guía con los 10 errores que rompen la gestión diaria de un centro de self-storage cuando todo vive en Excel — y cómo se corrige cada uno.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.itranser.com/guia-trasteros/">
+  <link rel="alternate" hreflang="es" href="https://www.itranser.com/guia-trasteros/">
+  <link rel="alternate" hreflang="x-default" href="https://www.itranser.com/guia-trasteros/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a2540'/%3E%3Ctext x='50' y='58' font-size='54' text-anchor='middle' fill='%23ffffff' font-family='Arial, Helvetica, sans-serif'%3EI%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Itranser">
+  <meta property="og:title" content="Guía gratuita: 10 errores al gestionar un centro de trasteros en Excel">
+  <meta property="og:description" content="Qué rompe realmente la operación diaria de un centro cuando todo vive en hojas de cálculo — y cómo se corrige. Descarga gratuita.">
+  <meta property="og:url" content="https://www.itranser.com/guia-trasteros/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://www.itranser.com/assets/itranser-logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Guía gratuita: 10 errores al gestionar un centro de trasteros en Excel">
+  <meta name="twitter:description" content="Descarga gratis la guía y descubre qué rompe Excel en la gestión de tu centro de self-storage.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+    :root {
+      --primary: #0891B2;
+      --primary-light: #22D3EE;
+      --secondary: #06B6D4;
+      --secondary-light: #67E8F9;
+      --accent: #0E7490;
+      --accent-light: #A5F3FC;
+      --dark: #0B0D17;
+      --darker: #060810;
+      --card-bg: rgba(255,255,255,0.03);
+      --card-border: rgba(255,255,255,0.06);
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --glass-bg: rgba(255,255,255,0.05);
+      --glass-border: rgba(255,255,255,0.1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--darker);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .bg-mesh { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+    .bg-mesh .orb {
+      position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.35;
+      animation: float 12s ease-in-out infinite;
+    }
+    .bg-mesh .orb:nth-child(1) { width: 500px; height: 500px; background: var(--primary); top: -15%; left: -10%; }
+    .bg-mesh .orb:nth-child(2) { width: 400px; height: 400px; background: var(--secondary); bottom: -10%; right: -10%; animation-delay: -4s; }
+    .bg-mesh .orb:nth-child(3) { width: 300px; height: 300px; background: var(--accent); top: 40%; left: 55%; animation-delay: -8s; }
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(30px, -30px) scale(1.05); }
+    }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1rem 5%;
+      background: rgba(6, 8, 16, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--card-border);
+    }
+    nav .logo img { height: 34px; display: block; }
+    nav .links { display: flex; align-items: center; gap: 2rem; }
+    nav .links a { color: var(--text-muted); text-decoration: none; font-size: .92rem; font-weight: 500; transition: color .2s; }
+    nav .links a:hover { color: var(--text); }
+
+    main { flex: 1; width: 100%; max-width: 760px; margin: 0 auto; padding: 8rem 1.5rem 4rem; }
+
+    .page-head { text-align: center; margin-bottom: 2.5rem; }
+    .overline {
+      display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--primary-light); margin-bottom: .75rem;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; line-height: 1.2; letter-spacing: -.02em; }
+    .page-head p { color: var(--text-muted); margin-top: .75rem; font-size: 1.05rem; }
+    .gradient {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+
+    .glass-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      backdrop-filter: blur(16px);
+      padding: 2.5rem;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .field-full { grid-column: 1 / -1; }
+
+    label { display: block; font-size: .88rem; font-weight: 600; margin-bottom: .4rem; }
+
+    input[type="text"], input[type="email"] {
+      width: 100%;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--glass-border);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: .95rem;
+      padding: .8rem 1rem;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.18);
+    }
+    input::placeholder { color: rgba(148, 163, 184, 0.6); }
+
+    .consent-row { display: flex; align-items: flex-start; gap: .65rem; margin-top: 1.25rem; font-size: .88rem; color: var(--text-muted); }
+    .consent-row input { accent-color: var(--primary); width: 16px; height: 16px; margin-top: .3rem; flex-shrink: 0; }
+    .consent-row a { color: var(--secondary-light); }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+      width: 100%; margin-top: 1.5rem;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #fff; text-decoration: none; border: none; cursor: pointer;
+      font-family: inherit; font-size: 1rem; font-weight: 700;
+      padding: .95rem 2rem; border-radius: 12px;
+      transition: transform .2s, box-shadow .2s, opacity .2s;
+      box-shadow: 0 4px 20px rgba(8, 145, 178, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(8, 145, 178, 0.45); }
+    .btn-primary:disabled { opacity: .6; cursor: not-allowed; transform: none; }
+
+    .form-status { margin-top: 1.25rem; padding: .9rem 1.1rem; border-radius: 10px; font-size: .92rem; display: none; }
+    .form-status.ok { display: block; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); color: #6EE7B7; }
+    .form-status.err { display: block; background: rgba(244, 63, 94, 0.1); border: 1px solid rgba(244, 63, 94, 0.35); color: #FDA4AF; }
+
+    #download-block { display: none; margin-top: 1.5rem; text-align: center; padding: 1.5rem; border: 1px dashed rgba(16,185,129,.45); border-radius: 14px; background: rgba(16,185,129,.06); }
+    #download-block.visible { display: block; }
+    #download-block .dl-btn {
+      display: inline-flex; align-items: center; gap: .5rem; margin-top: .75rem;
+      background: linear-gradient(135deg, #10B981 0%, #34D399 100%);
+      color: #06281c; text-decoration: none; border: none; cursor: pointer;
+      font-family: inherit; font-size: 1rem; font-weight: 700;
+      padding: .95rem 2rem; border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(16, 185, 129, 0.35);
+    }
+
+    .rgpd-note { margin-top: 1.5rem; font-size: .82rem; color: var(--text-muted); line-height: 1.6; }
+    .rgpd-note a { color: var(--secondary-light); }
+
+    .back-home { display: inline-block; margin-top: 2rem; color: var(--text-muted); text-decoration: none; font-size: .9rem; }
+    .back-home:hover { color: var(--primary-light); }
+
+    footer {
+      text-align: center; padding: 2rem 1.5rem; margin-top: auto;
+      border-top: 1px solid var(--card-border);
+      font-size: .85rem; color: var(--text-muted);
+    }
+    footer a { color: var(--text-muted); text-decoration: none; }
+    footer a:hover { color: var(--primary-light); }
+
+    @media (max-width: 640px) {
+      nav { padding: .8rem 1.25rem; }
+      nav .links { gap: 1rem; }
+      nav .links a:not(.lang-switch a) { display: none; }
+      .glass-card { padding: 1.5rem; }
+      .form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="bg-mesh">
+  <div class="orb"></div>
+  <div class="orb"></div>
+  <div class="orb"></div>
+</div>
+
+<nav>
+  <a href="/" class="logo" aria-label="Itranser — Inicio"><img src="/assets/itranser-logo.png" alt="Itranser"></a>
+  <div class="links">
+    <a href="/">Inicio</a>
+    <a href="/contacto.html">Contacto</a>
+  </div>
+</nav>
+
+<main>
+  <div class="page-head">
+    <span class="overline">Guía gratuita</span>
+    <h1>10 errores al gestionar un centro<br>de trasteros <span class="gradient">en Excel</span></h1>
+    <p>Qué rompe realmente la operación diaria de tu centro cuando todo vive en hojas de cálculo — y cómo se corrige cada uno.</p>
+  </div>
+
+  <div class="glass-card">
+    <form id="guia-form" novalidate>
+      <div class="form-grid">
+        <div>
+          <label for="g-nombre">Nombre *</label>
+          <input type="text" id="g-nombre" name="nombre" required minlength="2" autocomplete="name" placeholder="Tu nombre">
+        </div>
+        <div>
+          <label for="g-empresa">Empresa *</label>
+          <input type="text" id="g-empresa" name="empresa" required minlength="2" autocomplete="organization" placeholder="Nombre de tu empresa">
+        </div>
+        <div>
+          <label for="g-email">Email *</label>
+          <input type="email" id="g-email" name="email" required autocomplete="email" placeholder="tu@email.com">
+        </div>
+        <div>
+          <label for="g-centro">Centro de trasteros *</label>
+          <input type="text" id="g-centro" name="centro" required minlength="2" placeholder="Nombre o ubicación del centro">
+        </div>
+        <!-- Honeypot anti-spam: oculto con CSS, no con type=hidden -->
+        <div class="field-full" style="position:absolute; left:-9999px; top:-9999px;" aria-hidden="true">
+          <label for="g-web">Web</label>
+          <input type="text" id="g-web" name="web_url" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="field-full">
+          <div class="consent-row">
+            <input type="checkbox" id="g-newsletter" name="newsletter" required>
+            <label for="g-newsletter" style="margin:0; font-weight:400;">Quiero recibir novedades y ofertas de Itranser por email. Puedo darme de baja cuando quiera. *</label>
+          </div>
+        </div>
+      </div>
+      <button type="submit" class="btn-primary" id="g-submit">Enviar y descargar la guía ⬇️</button>
+      <div class="form-status" id="g-status" role="status" aria-live="polite"></div>
+      <div id="download-block">
+        <p style="font-weight:700; color:#6EE7B7;">¡Listo! Tu guía está preparada.</p>
+        <a class="dl-btn" id="g-dl" href="/guia-trasteros/guia-10-errores-excel.pdf" download>Descargar PDF 📄</a>
+      </div>
+      <p class="rgpd-note">
+        Al marcar la casilla y enviar el formulario, Itranser conservará tus datos (nombre, email, empresa y centro) para enviarte la guía y comunicaciones comerciales por email. Cada envío incluirá un enlace de baja y nuestra dirección de contacto. Más detalles en nuestra <a href="/politica-privacidad.html">Política de Privacidad</a>. Registramos la fecha y tu consentimiento expreso.
+      </p>
+    </form>
+  </div>
+
+  <a href="/" class="back-home">← Volver al inicio</a>
+</main>
+
+<footer>
+  <p>© 2026 Informática de Transportes y Servicios, S.A.U. — Todos los derechos reservados.</p>
+  <p style="margin-top:0.5rem;"><a href="/politica-privacidad.html">Política de Privacidad</a> · <a href="/politica-cookies.html">Política de Cookies</a> · <a href="/aviso-legal.html">Aviso legal</a></p>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var form = document.getElementById('guia-form');
+  var status = document.getElementById('g-status');
+  var submitBtn = document.getElementById('g-submit');
+  var dlBlock = document.getElementById('download-block');
+
+  function show(type, msg) {
+    status.className = 'form-status ' + type;
+    status.textContent = msg;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    status.className = 'form-status';
+
+    if (!form.checkValidity() || !document.getElementById('g-newsletter').checked) {
+      form.reportValidity();
+      show('err', 'Revisa los campos marcados: todos los campos y la casilla de consentimiento son necesarios para descargar la guía.');
+      return;
+    }
+
+    // Honeypot relleno = bot: fingir éxito y no enviar
+    if (document.getElementById('g-web').value) {
+      form.reset();
+      dlBlock.classList.add('visible');
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Enviando…';
+
+    var finishOk = function () {
+      form.reset();
+      dlBlock.classList.add('visible');
+      show('ok', 'Consentimiento registrado. Puedes descargar la guía a continuación.');
+    };
+    var finishErr = function (rate) {
+      show('err', rate
+        ? 'Has enviado demasiadas solicitudes, inténtalo más tarde.'
+        : 'No hemos podido registrar tu solicitud. Inténtalo de nuevo en unos minutos.');
+    };
+
+    var record = {
+      nombre: document.getElementById('g-nombre').value.trim(),
+      email: document.getElementById('g-email').value.trim(),
+      origen: 'guia',
+      empresa: document.getElementById('g-empresa').value.trim(),
+      centro: document.getElementById('g-centro').value.trim(),
+      texto: 'Quiero recibir novedades y ofertas de Itranser por email. Puedo darme de baja cuando quiera.'
+    };
+
+    var post = function () {
+      return fetch('https://webforms.pockethost.io/api/collections/consentimientos_newsletter/records', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(record)
+      });
+    };
+
+    // IP para prueba de consentimiento (mejor esfuerzo)
+    var withIp = Promise.resolve();
+    try {
+      withIp = fetch('https://api.ipify.org?format=json', { signal: AbortSignal.timeout(3000) })
+        .then(function (r) { return r.ok ? r.json() : {}; })
+        .then(function (d) { if (d && d.ip) { record.ip = d.ip; } })
+        .catch(function () {});
+    } catch (err) { /* sin IP, no bloquea */ }
+
+    withIp.then(post)
+      .then(function (res) {
+        if (res.status === 200 || res.status === 201) { finishOk(); }
+        else if (res.status === 429) { finishErr(true); }
+        else { finishErr(false); }
+      })
+      .catch(function () { finishErr(false); })
+      .then(function () {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Enviar y descargar la guía ⬇️';
+      });
+  });
+})();
+</script>
+
+<!-- Cookie consent banner (RGPD) -->
+<div id="cookie-banner" role="region" aria-label="Aviso de cookies" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#0B0D17;box-shadow:0 -4px 24px rgba(0,0,0,.35);padding:14px 20px;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+    <p style="flex:1;min-width:240px;margin:0;font-size:.85rem;line-height:1.5;color:#F1F5F9;">🍪 Utilizamos exclusivamente cookies y almacenamiento local de carácter técnico (guardar tu elección sobre este aviso). No usamos cookies de seguimiento, analítica ni publicidad. <a href="/politica-cookies.html" style="color:#67E8F9;text-decoration:underline;">Más información</a></p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button type="button" id="cookie-accept" style="background:#0891B2;color:#fff;border:none;padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Aceptar</button>
+      <button type="button" id="cookie-reject" style="background:transparent;color:#94A3B8;border:1px solid rgba(148,163,184,.35);padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Rechazar</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('cookie-banner');
+  function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  if (!stored('cookieConsent') && !stored('cookies_accepted')) { b.style.display = 'block'; }
+  function decide(v) {
+    try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+    b.style.display = 'none';
+  }
+  document.getElementById('cookie-accept').addEventListener('click', function () { decide('accepted'); });
+  document.getElementById('cookie-reject').addEventListener('click', function () { decide('rejected'); });
+})();
+</script>
+
+</body>
+</html>
