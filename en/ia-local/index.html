@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>On-premises AI for business — Installed on your own server, from €4,000 | Itranser</title>
-  <meta name="description" content="Artificial intelligence installed in your own company: a DGX/GPU server with LiteLLM and vLLM, local text and vision models (Qwen 3.6 35B), image generation (SDXL) and video (LTX). Your data never leaves your company. OpenAI-compatible API. From €4,000.">
+  <meta name="description" content="Artificial intelligence installed in your own company on NVIDIA DGX Spark or Strix Halo hardware, with LiteLLM and vLLM: local text and vision models, image and video generation. Your own AI to build with (agents, internal apps, automation) or custom development on top of it. Your data never leaves your company. From €4,000.">
   <meta name="keywords" content="on-premises AI, local AI for business, private AI server, vLLM, LiteLLM, DGX, AI data privacy, self-hosted AI">
   <link rel="canonical" href="https://www.itranser.com/en/ia-local/">
   <link rel="alternate" hreflang="es" href="https://www.itranser.com/ia-local/">
@@ -34,7 +34,7 @@
       "url": "https://www.itranser.com/"
     },
     "areaServed": "ES",
-    "description": "Installation of an AI system inside the client's own company: a DGX/GPU server with LiteLLM and vLLM, local text and multimodal vision models (Qwen 3.6 35B), image generation (SDXL) and video generation (LTX). All data is processed entirely on the client's hardware, never leaving the company. OpenAI-compatible API (/v1). Includes installation, model setup, API and training.",
+    "description": "Installation of an AI system inside the client's own company on dedicated hardware (high-end NVIDIA DGX Spark or AMD Strix Halo platform for tighter budgets), with vLLM as the inference engine and LiteLLM as the unified gateway. Local text and multimodal vision models, image and video generation. Two service models: the company gets its own local AI to build with (agents, internal applications, automation), or Itranser develops the custom application the client needs on top of that AI. All data is processed entirely on the client's hardware, never leaving the company. OpenAI-compatible API (/v1). Includes installation, model setup, API and training.",
     "offers": {
       "@type": "Offer",
       "price": "4000",
@@ -300,7 +300,7 @@
 <section class="hero">
   <div class="badge">✦ AI in your company · No cloud · Your data, your machine</div>
   <h1>Your own AI, in your company.<br><span class="gradient">From €4,000</span></h1>
-  <p>We install a complete artificial intelligence system inside your company: text, document and image understanding, image generation and video. Everything runs on your own hardware.</p>
+  <p>We install a complete artificial intelligence system inside your company and put it to work: your own local AI to build whatever you need, or we develop the application you want for you. Text, document understanding, images and video. Everything runs on your own hardware.</p>
   <p class="price-note">Installation price from €4,000. Required hardware is detailed in the quotation.</p>
   <div class="hero-buttons">
     <a href="/en/contact.html?tipo=proyecto" class="btn-primary">Request a demo →</a>
@@ -328,7 +328,27 @@
     <div class="card reveal">
       <div class="icon-wrap">🏢</div>
       <h3>On your own machine</h3>
-      <p>The system runs on a DGX/GPU server inside your company. You control the system, the models and the data, like any other internal server.</p>
+      <p>The system runs on a dedicated AI server inside your company: NVIDIA DGX Spark (high end) or an AMD Strix Halo platform (tighter budget). You control the system, the models and the data.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TWO WAYS TO PUT AI TO WORK -->
+<section class="section-alt" id="models">
+  <div class="section-title reveal">
+    <span class="overline">Our service</span>
+    <h2>Two ways to put AI to work in your company</h2>
+  </div>
+  <div class="grid">
+    <div class="card reveal">
+      <div class="icon-wrap">🚀</div>
+      <h3>1 · Your own local AI</h3>
+      <p>We install <strong>your own AI</strong> so your team can build whatever it wants: agents, internal applications, automations. An AI that works only for you, with nothing leaving your company.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">💻</div>
+      <h3>2 · Custom development with AI</h3>
+      <p>Like bespoke software of old: <strong>we develop for you</strong> the application you need, built and running on your local AI. You use it; we build and maintain it.</p>
     </div>
   </div>
 </section>
@@ -343,17 +363,17 @@
     <div class="card reveal">
       <div class="icon-wrap">⚙️</div>
       <h3>Installation</h3>
-      <p>Deployment on a DGX/GPU server in your company, with vLLM as the inference engine and LiteLLM as the unified gateway.</p>
+      <p>Deployment on a dedicated AI server inside your company — NVIDIA DGX Spark or Strix Halo depending on budget — with vLLM as the inference engine and LiteLLM as the unified gateway.</p>
     </div>
     <div class="card reveal">
       <div class="icon-wrap">🧠</div>
       <h3>Text and vision models</h3>
-      <p>A local multimodal text and vision model (Qwen 3.6 35B) for chat, document and image analysis, and internal agents.</p>
+      <p>Local multimodal text and vision models for chat, document and image analysis, and internal agents that work with your information without it ever leaving the company.</p>
     </div>
     <div class="card reveal">
       <div class="icon-wrap">🎨</div>
       <h3>Images and video</h3>
-      <p>Image generation with SDXL and video generation with LTX, for marketing material and internal content without relying on external services.</p>
+      <p>Image and video generation with local models, for marketing material and internal content without relying on external services.</p>
     </div>
     <div class="card reveal">
       <div class="icon-wrap">🔌</div>
@@ -368,19 +388,41 @@
   </div>
 </section>
 
+<!-- HARDWARE -->
+<section class="section" id="hardware">
+  <div class="section-title reveal">
+    <span class="overline">Hardware</span>
+    <h2>Two options depending on your budget</h2>
+  </div>
+  <div class="grid">
+    <div class="card reveal">
+      <div class="icon-wrap">⚡</div>
+      <h3>NVIDIA DGX Spark — high end</h3>
+      <p>The benchmark in local AI: a dedicated GPU with unified memory delivering AI-server performance in a desktop form factor. For demanding workloads: many users, advanced agents and intensive image and video generation.</p>
+    </div>
+    <div class="card reveal">
+      <div class="icon-wrap">💶</div>
+      <h3>Strix Halo — tighter budget</h3>
+      <p>An AMD platform with large unified memory that brings local AI to a more accessible entry point, keeping the essentials: text and vision models, images and video, and all data inside your company.</p>
+    </div>
+  </div>
+  <p class="reveal" style="text-align:center;color:var(--text-muted);max-width:680px;margin:2rem auto 0;">In both cases the system is served with vLLM as the inference engine and LiteLLM as the unified gateway, with an OpenAI-compatible API. We recommend the best option once we understand your use case.</p>
+</section>
+
 <!-- STACK -->
-<section class="section" id="tecnologia">
+<section class="section-alt" id="tecnologia">
   <div class="section-title reveal">
     <span class="overline">Technology</span>
     <h2>The same kind of system we run ourselves</h2>
   </div>
   <div class="tech-grid reveal">
-    <div class="tech-item">NVIDIA DGX / GPU</div>
+    <div class="tech-item">NVIDIA DGX Spark</div>
+    <div class="tech-item">Strix Halo (AMD)</div>
     <div class="tech-item">vLLM</div>
     <div class="tech-item">LiteLLM</div>
-    <div class="tech-item">Qwen 3.6 35B (texto y visión)</div>
-    <div class="tech-item">SDXL (imágenes)</div>
-    <div class="tech-item">LTX (vídeo)</div>
+    <div class="tech-item">Text and vision models</div>
+    <div class="tech-item">Image generation</div>
+    <div class="tech-item">Video generation</div>
     <div class="tech-item">API OpenAI /v1</div>
   </div>
 </section>
