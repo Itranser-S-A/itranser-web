@@ -489,13 +489,42 @@
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
     }
-    footer p { opacity: 0.8; }
+    footer p { opacity: 1; }
     footer a {
-      color: var(--accent);
+      color: var(--secondary-light);
       text-decoration: none;
       transition: color 0.3s;
     }
     footer a:hover { color: #fff; }
+
+
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--primary);
+      backdrop-filter: blur(12px);
+      color: var(--accent-light); text-decoration: none;
+      padding: 0.9rem 2.2rem; border-radius: 14px;
+      font-weight: 600; font-size: 1rem;
+      transition: all 0.3s;
+    }
+    .btn-secondary:hover {
+      background: rgba(8,145,178,0.15);
+      transform: translateY(-2px);
+    }
+    /* FAQ */
+    .faq-list {
+      max-width: 820px; margin: 0 auto;
+      display: flex; flex-direction: column; gap: 1rem;
+    }
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 1.25rem 1.5rem;
+    }
+    .faq-item h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.5rem; }
+    .faq-item p { color: var(--text-muted); font-size: 0.95rem; }
 
     @media (max-width: 768px) {
       nav { padding: 0.8rem 1.2rem; }
@@ -577,46 +606,6 @@
   </div>
 </section>
 
-<!-- TECH -->
-<section class="tech" id="tech">
-  <div class="tech-inner reveal">
-    <div class="section-title">
-      <span class="overline">Technologies</span>
-      <h2>The right tools for every project</h2>
-    </div>
-    <div class="tech-grid">
-      <div class="tech-item"><span class="dot" style="background:#027DFD"></span>Flutter</div>
-      <div class="tech-item"><span class="dot" style="background:#61DAFB"></span>React</div>
-      <div class="tech-item"><span class="dot" style="background:#339933"></span>Node.js</div>
-      <div class="tech-item"><span class="dot" style="background:#B833E0"></span>PocketBase</div>
-      <div class="tech-item"><span class="dot" style="background:#3178C6"></span>TypeScript</div>
-      <div class="tech-item"><span class="dot" style="background:#E34F26"></span>HTML/CSS</div>
-      <div class="tech-item"><span class="dot" style="background:#4479A1"></span>MySQL</div>
-      <div class="tech-item"><span class="dot" style="background:#003545"></span>SQLite</div>
-      <div class="tech-item"><span class="dot" style="background:#F24E1E"></span>Figma</div>
-      <div class="tech-item"><span class="dot" style="background:#F05032"></span>Git</div>
-      <div class="tech-item"><span class="dot" style="background:#2496ED"></span>Docker</div>
-      <div class="tech-item"><span class="dot" style="background:#6CC24A"></span>Linux</div>
-    </div>
-  </div>
-</section>
-
-<!-- IA LOCAL (featured) -->
-<section class="tech" id="local-ai">
-  <div class="tech-inner reveal">
-    <div class="section-title">
-      <span class="overline">Featured service · Local AI</span>
-      <h2>Your own AI, in your company. From €4,000</h2>
-      <p style="color:var(--text-muted);max-width:640px;margin:1rem auto 0;">Our flagship service: we install artificial intelligence inside your own company on NVIDIA DGX Spark or Strix Halo hardware, with LiteLLM and vLLM. Your own AI to build with (agents, internal apps, automation), or we develop the application you need for you. Text, vision, images and video, with your data never leaving the company.</p>
-    </div>
-    <div class="hero-buttons" style="justify-content:center;">
-      <a href="/en/ia-local/" class="btn-primary">Discover on-premises AI →</a>
-      <a href="/en/contact.html?tipo=presupuesto" class="btn-secondary">Request a quote</a>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
 <section class="projects" id="projects">
   <div class="section-title reveal">
     <span class="overline">Projects</span>
@@ -665,6 +654,46 @@
   </div>
 </section>
 
+<!-- TECH -->
+<section class="tech" id="tech">
+  <div class="tech-inner reveal">
+    <div class="section-title">
+      <span class="overline">Technologies</span>
+      <h2>The right tools for every project</h2>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-item"><span class="dot" style="background:#027DFD"></span>Flutter</div>
+      <div class="tech-item"><span class="dot" style="background:#61DAFB"></span>React</div>
+      <div class="tech-item"><span class="dot" style="background:#339933"></span>Node.js</div>
+      <div class="tech-item"><span class="dot" style="background:#B833E0"></span>PocketBase</div>
+      <div class="tech-item"><span class="dot" style="background:#3178C6"></span>TypeScript</div>
+      <div class="tech-item"><span class="dot" style="background:#E34F26"></span>HTML/CSS</div>
+      <div class="tech-item"><span class="dot" style="background:#4479A1"></span>MySQL</div>
+      <div class="tech-item"><span class="dot" style="background:#003545"></span>SQLite</div>
+      <div class="tech-item"><span class="dot" style="background:#F24E1E"></span>Figma</div>
+      <div class="tech-item"><span class="dot" style="background:#F05032"></span>Git</div>
+      <div class="tech-item"><span class="dot" style="background:#2496ED"></span>Docker</div>
+      <div class="tech-item"><span class="dot" style="background:#6CC24A"></span>Linux</div>
+    </div>
+  </div>
+</section>
+
+<!-- IA LOCAL (featured) -->
+<section class="tech" id="local-ai">
+  <div class="tech-inner reveal">
+    <div class="section-title">
+      <span class="overline">Featured service · Local AI</span>
+      <h2>Your own AI, in your company. From €4,000</h2>
+      <p style="color:var(--text-muted);max-width:640px;margin:1rem auto 0;">Our flagship service: we install artificial intelligence inside your own company on NVIDIA DGX Spark or Strix Halo hardware, with LiteLLM and vLLM. Your own AI to build with (agents, internal apps, automation), or we develop the application you need for you. Text, vision, images and video, with your data never leaving the company.</p>
+    </div>
+    <div class="hero-buttons" style="justify-content:center;">
+      <a href="/en/ia-local/" class="btn-primary">Discover on-premises AI →</a>
+      <a href="/en/contact.html?tipo=presupuesto" class="btn-secondary">Request a quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
 <!-- STATS -->
 <div class="stats reveal">
   <div class="stat-item">
@@ -711,6 +740,64 @@
     </div>
   </div>
 </section>
+
+
+<section class="why-us" id="faq">
+  <div class="why-us-inner">
+    <div class="section-title reveal">
+      <span class="overline">Frequently asked questions</span>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <h3>How much does self-storage management software cost?</h3>
+        <p>It depends on the number of units and the features you need. Request a quote with no obligation and we will tailor it to your facility.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>Does it work on web, mobile and desktop?</h3>
+        <p>Yes. We develop for web, mobile (iOS and Android with Flutter) and desktop, whichever best fits your operations.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>Can customers book online 24/7 with SelfStorage?</h3>
+        <p>Yes. SelfStorage includes interactive facility maps, invoicing, payments and a 24/7 online booking portal for your customers.</p>
+      </div>
+      <div class="faq-item reveal">
+        <h3>Do you also build custom software besides your products?</h3>
+        <p>Yes. Besides SelfStorage and Inmudata, we develop custom software: mobile, web and desktop applications, end-to-end.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does self-storage management software cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on the number of units and the features you need. Request a quote with no obligation and we will tailor it to your facility." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on web, mobile and desktop?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. We develop for web, mobile (iOS and Android with Flutter) and desktop, whichever best fits your operations." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can customers book online 24/7 with SelfStorage?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. SelfStorage includes interactive facility maps, invoicing, payments and a 24/7 online booking portal for your customers." }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you also build custom software besides your products?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Besides SelfStorage and Inmudata, we develop custom software: mobile, web and desktop applications, end-to-end." }
+    }
+  ]
+}
+</script>
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
