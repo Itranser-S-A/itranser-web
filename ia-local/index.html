@@ -43,6 +43,70 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Qué es el servicio de IA local de Itranser?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Es la instalación de un sistema completo de inteligencia artificial en hardware propio dentro de la empresa del cliente: un servidor de IA dedicado (NVIDIA DGX Spark de alta gama o plataforma AMD Strix Halo para presupuesto ajustado), con vLLM como motor de inferencia y LiteLLM como puerta de entrada unificada. Incluye modelos locales de texto y visión, generación de imágenes y vídeo, API compatible con OpenAI (/v1) y formación al equipo. La instalación parte de 4.000 €."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Mis datos salen de la empresa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Todo se procesa íntegramente en el hardware instalado en la propia empresa: documentos, imágenes y conversaciones nunca viajan a servicios de terceros ni a la nube."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué hardware se utiliza para la IA local?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Itranser instala el sistema sobre hardware dedicado dentro de la empresa: NVIDIA DGX Spark como opción de alta gama o una plataforma AMD Strix Halo como punto de entrada más accesible. La opción recomendada se decide según el caso de uso y el hardware necesario se detalla en el presupuesto."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué puede hacer una IA local instalada en mi empresa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Trabaja con modelos locales de texto y visión multimodal para chat, análisis de documentos e imágenes y agentes internos; genera imágenes y vídeo para marketing y contenido interno; y expone una API compatible con OpenAI (/v1) para conectar las herramientas y aplicaciones actuales sin cambios. Dos formas de usarla: el equipo desarrolla sobre su propia IA (agentes, apps internas, automatización) o Itranser programa a medida la aplicación que el cliente necesite."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se puede conectar con nuestras aplicaciones actuales?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. El sistema expone una API compatible con OpenAI (/v1), por lo que las aplicaciones y herramientas que ya usáis pueden conectarse sin cambios."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta la IA local de Itranser?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La instalación parte de 4.000 €. El hardware necesario y la configuración se detallan en un presupuesto a medida, sin costes de suscripción por token a proveedores externos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Incluye formación para el equipo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. La instalación incluye formación para que el equipo saque partido al sistema desde el primer día: chat, visión de documentos, generación de contenido y agentes internos."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
@@ -424,6 +488,40 @@
     <div class="tech-item">Generación de imágenes</div>
     <div class="tech-item">Generación de vídeo</div>
     <div class="tech-item">API OpenAI /v1</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="preguntas">
+  <div class="section-title reveal">
+    <span class="overline">Preguntas frecuentes</span>
+    <h2>Dudas habituales sobre la IA local</h2>
+  </div>
+  <div class="grid">
+    <div class="card reveal">
+      <h3>¿Qué es el servicio de IA local de Itranser?</h3>
+      <p>La instalación de un sistema completo de inteligencia artificial en hardware propio dentro de tu empresa: servidor de IA dedicado (NVIDIA DGX Spark o Strix Halo), vLLM como motor de inferencia y LiteLLM como puerta de entrada unificada, con modelos locales de texto y visión, generación de imágenes y vídeo, API compatible con OpenAI (/v1) y formación. La instalación parte de 4.000&nbsp;€.</p>
+    </div>
+    <div class="card reveal">
+      <h3>¿Mis datos salen de la empresa?</h3>
+      <p>No. Todo se procesa íntegramente en el hardware instalado en tu empresa: documentos, imágenes y conversaciones nunca viajan a servicios de terceros ni a la nube.</p>
+    </div>
+    <div class="card reveal">
+      <h3>¿Qué hardware se utiliza?</h3>
+      <p>Hardware dedicado dentro de la empresa: NVIDIA DGX Spark como opción de alta gama o una plataforma AMD Strix Halo como punto de entrada más accesible. La opción recomendada se decide según tu caso de uso y el hardware necesario se detalla en el presupuesto.</p>
+    </div>
+    <div class="card reveal">
+      <h3>¿Qué puede hacer una IA local?</h3>
+      <p>Modelos locales de texto y visión multimodal para chat, análisis de documentos e imágenes y agentes internos; generación de imágenes y vídeo; y una API compatible con OpenAI (/v1). Puedes usarla tu equipo para desarrollar (agentes, apps internas, automatización) o nosotros te programamos a medida la aplicación que necesites.</p>
+    </div>
+    <div class="card reveal">
+      <h3>¿Se puede conectar con nuestras aplicaciones actuales?</h3>
+      <p>Sí. El sistema expone una API compatible con OpenAI (/v1), por lo que las aplicaciones y herramientas que ya usas pueden conectarse sin cambios.</p>
+    </div>
+    <div class="card reveal">
+      <h3>¿Cuánto cuesta?</h3>
+      <p>La instalación parte de 4.000&nbsp;€. El hardware necesario y la configuración se detallan en un presupuesto a medida, sin suscripciones por token a proveedores externos. La instalación incluye formación para tu equipo.</p>
+    </div>
   </div>
 </section>
 

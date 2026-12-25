@@ -43,6 +43,70 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Itranser's on-premises AI service?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is the installation of a complete artificial intelligence system on hardware owned by the client, inside their company: a dedicated AI server (high-end NVIDIA DGX Spark or an AMD Strix Halo platform for tighter budgets), with vLLM as the inference engine and LiteLLM as the unified gateway. It includes local text and vision models, image and video generation, an OpenAI-compatible API (/v1) and team training. Installation starts from €4,000."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does my data leave the company?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Everything is processed entirely on the hardware installed at your company: documents, images and conversations never travel to third-party services or to the cloud."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What hardware is used for local AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Itranser installs the system on dedicated hardware inside the company: NVIDIA DGX Spark as the high-end option or an AMD Strix Halo platform as a more accessible entry point. The recommended option is decided based on your use case, and the required hardware is detailed in the quotation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What can a local AI installed in my company do?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It works with local multimodal text and vision models for chat, document and image analysis and internal agents; generates images and video for marketing and internal content; and exposes an OpenAI-compatible API (/v1) so your current tools can connect without changes. Two ways to use it: your team builds on its own AI (agents, internal apps, automation), or Itranser develops the custom application you need."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can it connect to our current applications?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The system exposes an OpenAI-compatible API (/v1), so the applications and tools you already use can connect without changes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Itranser's local AI cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Installation starts from €4,000. The required hardware and configuration are detailed in a tailored quotation, with no per-token subscriptions to external providers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it include training for the team?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The installation includes training so your team gets value from day one: chat, document understanding, content generation and internal agents."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
@@ -424,6 +488,40 @@
     <div class="tech-item">Image generation</div>
     <div class="tech-item">Video generation</div>
     <div class="tech-item">API OpenAI /v1</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="preguntas">
+  <div class="section-title reveal">
+    <span class="overline">FAQ</span>
+    <h2>Common questions about local AI</h2>
+  </div>
+  <div class="grid">
+    <div class="card reveal">
+      <h3>What is Itranser's on-premises AI service?</h3>
+      <p>The installation of a complete artificial intelligence system on your own hardware, inside your company: a dedicated AI server (NVIDIA DGX Spark or Strix Halo), vLLM as the inference engine and LiteLLM as the unified gateway, with local text and vision models, image and video generation, an OpenAI-compatible API (/v1) and training. Installation starts from €4,000.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Does my data leave the company?</h3>
+      <p>No. Everything is processed entirely on the hardware installed at your company: documents, images and conversations never travel to third-party services or to the cloud.</p>
+    </div>
+    <div class="card reveal">
+      <h3>What hardware is used?</h3>
+      <p>Dedicated hardware inside the company: NVIDIA DGX Spark as the high-end option or an AMD Strix Halo platform as a more accessible entry point. The recommended option depends on your use case, and the required hardware is detailed in the quotation.</p>
+    </div>
+    <div class="card reveal">
+      <h3>What can a local AI do?</h3>
+      <p>Local multimodal text and vision models for chat, document and image analysis and internal agents; image and video generation; and an OpenAI-compatible API (/v1). Your team can build on it (agents, internal apps, automation), or we develop the custom application you need.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Can it connect to our current applications?</h3>
+      <p>Yes. The system exposes an OpenAI-compatible API (/v1), so the applications and tools you already use can connect without changes.</p>
+    </div>
+    <div class="card reveal">
+      <h3>How much does it cost?</h3>
+      <p>Installation starts from €4,000. The required hardware and configuration are detailed in a tailored quotation, with no per-token subscriptions to external providers. Training for your team is included.</p>
+    </div>
   </div>
 </section>
 

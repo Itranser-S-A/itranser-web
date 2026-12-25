@@ -10,7 +10,7 @@
 
 ## Services
 
-On-premises AI for business: complete AI system installed on a DGX/GPU server in the client's own company (from €4,000) — vLLM + LiteLLM, local text and vision model (Qwen 3.6 35B), image generation (SDXL), video generation (LTX), OpenAI-compatible API (/v1). All data processed on the client's hardware, never leaving the company. See https://www.itranser.com/ia-local/.
+On-premises AI for business: complete AI system installed on dedicated hardware (NVIDIA DGX Spark or AMD Strix Halo) in the client's own company (from €4,000) — vLLM + LiteLLM, local text and vision models, image and video generation, internal agents, OpenAI-compatible API (/v1). All data processed on the client's hardware, never leaving the company. FAQ available on the page. See https://www.itranser.com/ia-local/.
 
 Custom software development: mobile apps (Flutter, iOS/Android), web applications (React SPAs/PWAs, dashboards, platforms), cross-platform desktop apps, and bespoke solutions (APIs, integrations, automation, tailored architectures).
 
