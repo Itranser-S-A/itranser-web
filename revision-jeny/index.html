@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Vista previa no indexable de la propuesta de revisión de itranser-web de Jeny. No forma parte de la web pública.">
+<title>Revisión itranser-web — propuesta de Jeny (vista previa)</title>
+<style>
+:root { --bg:#060810; --card:rgba(255,255,255,.04); --border:rgba(255,255,255,.1); --txt:#e5e7eb; --mut:#9ca3af; --acc:#22D3EE; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--txt); font-family:Inter,system-ui,sans-serif; line-height:1.6; }
+main { max-width:860px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+h1 { font-size:1.7rem; } h2 { color:var(--acc); margin-top:2.2rem; font-size:1.25rem; }
+h3 { font-size:1.05rem; margin-top:1.6rem; }
+code { background:var(--card); padding:.1em .4em; border-radius:4px; font-size:.9em; }
+table { border-collapse:collapse; width:100%; font-size:.9em; }
+th,td { border:1px solid var(--border); padding:.45em .6em; text-align:left; }
+.banner { background:rgba(34,211,238,.08); border:1px solid var(--border); border-radius:10px; padding:.9rem 1rem; margin-bottom:1.5rem; font-size:.92rem; color:var(--mut); }
+.banner b { color:var(--txt); }
+a { color:var(--acc); }
+li { margin:.3rem 0; }
+</style>
+</head>
+<body>
+<main>
+<div class="banner"><b>Página de vista previa NO INDEXABLE.</b> Propuesta de revisión preparada por Jeny sobre itranser-web (master 31bf08c). Ningún cambio de esta propuesta está aplicado en la web pública. Sin hreflang, excluida de sitemap y llms.txt.</div>
+<h1>Revisión completa itranser-web — propuesta de cambios</h1>
+<p>Fecha: 2026-12-26 · Base: master commit 31bf08c (tar md5 490b81bc2885c4cf6df4d9faa92dff23, verificado)
+Alcance: 26 HTML (ES+EN), legales, blog, SEO/IA (meta/OG, canonical, hreflang, JSON-LD, llms.txt, sitemap), capturas, navegación.
+Nada se ha aplicado: todo lo de abajo es PROPUESTA. Cambios reversibles (parches git puntuales, un commit por bloque).
+Reglas auditadas: sin clientes/testimonios/cifras inventados · sin datos reales de grupo/clientes · sin nombres de modelos de IA · único precio "IA local desde 4000 EUR" · SEO/IA intacto.</p>
+<h2>Resumen ejecutivo</h2>
+<ul>
+<li>SEO/IA técnico: en muy buen estado. JSON-LD válidos (17 bloques, 0 errores), hreflang recíproco con x-default correcto, sitemap válido y completo, sin enlaces internos rotos, FAQ sincronizada en home/selfstorage. Lo que se propone aquí NO toca meta/OG ni canonical/hreflang salvo correcciones puntuales de cumplimiento.</li>
+<li>Incumplimientos de reglas (prioridad alta): nombre de agente de IA en el hero de ia-local (ES+EN) y datos reales de una migración de cliente en selfstorage (ES+EN).</li>
+<li>Errores funcionales/duplicación alta: formulario EN sin selector "tipo" (los ?tipo= de todos los CTAs EN no hacen nada), banner de cookies duplicado en en/cookies-policy.html, captura duplicada glupglup-5.jpg.</li>
+<li>Legal: descoordinación entre politica-privacidad.html y los formularios reales (newsletter con IP, formulario de la guía).</li>
+</ul>
+<h2>PRIORIDAD ALTA</h2>
+<ol>
+<li>ia-local/index.html + en/ia-local/index.html — Hero (ES línea ~383)</li>
+<li>Problema: "un agente de IA local basado en Hermes Agent" → nombra un agente/modelo de IA concreto (regla 3). Paridad EN ("built on Hermes Agent").</li>
+<li>Cambio: «Instalamos en tu empresa un sistema de IA local completo y te lo ponemos a trabajar…» / EN equivalente.</li>
+<li>
+<p>Nota SEO: actualizar también llms.txt/llms-full.txt si describen el hero con ese nombre (ver hallazgo 14).</p>
+</li>
+<li>
+<p>selfstorage/index.html + en/selfstorage/index.html — FAQ migración y sección Migración</p>
+</li>
+<li>Problema: "migración íntegra desde Access / Store-IT: +2.600 clientes, +89.000 documentos, 100%", alt "267 módulos", badge "En producción" y CTA "gestionando instalaciones reales" → datos reales de una instalación de cliente sin etiqueta (reglas 1 y 2). Las cifras están también en llms.txt/llms-full.txt.</li>
+<li>Cambio propuesto: «Sí. Hemos migrado instalaciones completas desde sistemas legacy (Access y otros) conservando clientes, documentos y la numeración original. Cada caso se evalúa en una demo.» Sustituir stats por beneficios cualitativos sin cifras. CTA: «SelfStorage está en producción. Te enseñamos la plataforma en una demo personalizada.» Sincronizar llms.txt y FAQPage JSON-LD si se tocan las preguntas.</li>
+<li>
+<p>Alternativa (solo si Aurelio confirma autorización del cliente): mantener cifras etiquetadas "datos de una migración real, publicados con autorización".</p>
+</li>
+<li>
+<p>en/contact.html — formulario</p>
+</li>
+<li>Problema: falta el selector "tipo" (Demo / Presupuesto / Proyecto a medida) y su JS de preselección; todos los CTAs EN con ?tipo=demo|presupuesto|proyecto (en/index.html ×4, en/ia-local ×4) no hacen nada.</li>
+<li>
+<p>Cambio: añadir grupo tipo traducido ("Request a SelfStorage demo / Request a quote / Custom project") + lógica URLSearchParams idéntica a contacto.html:331.</p>
+</li>
+<li>
+<p>en/cookies-policy.html — banner cookies duplicado (líneas 263–285 y 287–309)</p>
+</li>
+<li>Problema: dos bloques idénticos id="cookie-banner" + doble init de listeners (el segundo bloque queda muerto).</li>
+<li>
+<p>Cambio: eliminar el segundo bloque (líneas 287–309).</p>
+</li>
+<li>
+<p>glup-glup/screenshots/glupglup-5.jpg — captura duplicada</p>
+</li>
+<li>Problema: md5 idéntico a glupglup-1.jpg (Turbo Beber) pero el alt dice "juego Impostor".</li>
+<li>
+<p>Cambio: exportar la captura real del Impostor o eliminar la 5ª y ajustar alt/OG.</p>
+</li>
+<li>
+<p>politica-privacidad.html ↔ contacto.html / guia-trasteros — incoherencia legal</p>
+</li>
+<li>Problema: la política dice que los datos "no se usan para publicidad" y "se eliminan tras atender la solicitud", pero contacto guarda consentimiento newsletter con IP (ipify) en consentimientos_newsletter, y guia-trasteros hace la newsletter OBLIGATORIA para descargar la guía; tampoco declara los campos empresa/centro.</li>
+<li>
+<p>Cambio: ampliar sección 2 (formulario guía, registro de consentimiento comercial con email+fecha+IP como prueba LSSI, plazos) y añadir PocketHost (webforms.pockethost.io) como encargado en sección 5. En guia-trasteros, hacer la casilla newsletter opcional y desacoplarla de la descarga.</p>
+</li>
+<li>
+<p>blog/precios-software-trasteros-2026/index.html — tabla de precios de terceros (19 €–349 €, 118,20 €, ~61 €…)</p>
+</li>
+<li>Problema: regla 4 dice único precio autorizado "IA local desde 4000 EUR". Son precios de terceros con disclaimer, pero incumplen la regla literal.</li>
+<li>Cambio: sustituir cifras por horquillas cualitativas ("plan de entrada/intermedio/completo") y titular a «Cómo se precio el software de gestión de trasteros»; o pedir aprobación explícita a Aurelio para mantener la tabla.</li>
+</ol>
+<h2>PRIORIDAD MEDIA</h2>
+<ol>
+<li>
+<p>index.html — JSON-LD Organization expone aherranz@its.es como contactType "ventas" (dato personal en datos estructurados). Cambio: email genérico (info@/ventas@its.es). El del aviso legal puede quedar (exigencia LSSI).</p>
+</li>
+<li>
+<p>ia-local → contacto — CTA usa ?tipo=proyecto pero preselecciona "Proyecto a medida", no "Demo"; y el select de intereses no tiene opción "IA local". Cambio: añadir <option value="ia-local">IA local</option> (+ ia-local en VALID_INTEREST de contacto.html) y usar ?interes=ia-local&amp;tipo=demo.</p>
+</li>
+<li>
+<p>inmudata/2026-04-16_inmudata-contracts.png — email personal aurelio.herranz@gmail.com visible en la barra lateral de la captura. Cambio: regenerar con operador genérico (demo@itranser.com). Resto de capturas selfstorage/inmudata: datos ficticios verosímiles, aceptables — revisar de todas formas antes de publicar nada nuevo.</p>
+</li>
+<li>
+<p>llms.txt / llms-full.txt — desincronía: llms-full "Last updated: 2026-11-09" (sitio cambió 12-25; no menciona posicionamiento de agente ni blog); llms.txt omite blog/precios-software-trasteros-2026/, contacto.html (+EN) y guia-trasteros/. Cambio: añadir esas 4 entradas en ## Pages, actualizar Last updated y añadir sección breve de blog. (Todas las demás URLs de llms.txt verificadas vivas.)</p>
+</li>
+<li>
+<p>en/contact.html — sin casilla newsletter y su texto dice "no se usarán para marketing": divergencia ES/EN. Cambio: decidir una sola política y alinear ambas versiones.</p>
+</li>
+<li>
+<p>en/index.html + en/selfstorage — paridad de CTAs con ES (ES tiene 3, EN 2). Alinear tras aplicar hallazgo 2.</p>
+</li>
+<li>
+<p>glup-glup/index.html — botón "Jugar en la web" fuera de .store-buttons rompe la jerarquía del hero. Además branding: package Play com.escaperumapp y web en escaperum.itranser.com (marca "Escaperum") vs página "Glup-Glup" — unificar si es intencional.</p>
+</li>
+<li>
+<p>guia-trasteros/index.html — sin JSON-LD (landing lead-gen). Cambio: añadir bloque WebPage con name/url/inLanguage. También: guarda el lead como contacto normal con interes ['otro'] hardcodeado → campo origen:'guia' o colección separada.</p>
+</li>
+<li>
+<p>inmudata/cookies.html — canonical relativo (/politica-cookies.html) en página noindex con meta refresh. Cambio: URL absoluta o quitar el canonical.</p>
+</li>
+<li>
+<p>en/inmudata — "Vencimientos" mal traducido como "Renewals". Cambio: "Due dates" ("Alerts &amp; Due Dates").</p>
+</li>
+</ol>
+<h2>PRIORIDAD BAJA</h2>
+<ol>
+<li>index.html — hero con 3 CTAs donde 2 apuntan al mismo sitio; fusionar presupuesto en uno. Añadir FAQ de IA local en la home (enlazando /ia-local/) — mantener FAQPage JSON-LD sincronizada si se añade.</li>
+<li>blog (ambos posts) — sin enlaces cruzados ni índice; añadir "← Artículos" / relacionados. JSON-LD Article sin image ni dateModified → añadir ambos.</li>
+<li>og:image genérica (logo 528×220, ratio no 1.91:1) en ia-local, guia-trasteros y blog → crear imágenes 1200×630 específicas + twitter:image.</li>
+<li>inmudata/index.html — sin favicon link; onmouseover/onmouseout inline en vez del patrón IntersectionObserver; errata "todo tu cartera" → "toda tu cartera".</li>
+<li>contacto.html — label "¿Qué quieres?" → "¿Qué necesitas?".</li>
+<li>glup-glup — "¡La diversión está garantizada!" claim fuerte → "La fiesta empieza aquí". "Abusón" sin traducir en EN (ok si es marca del juego; si no, traducir).</li>
+<li>aviso-legal.html — nav "https://www.itranser.com#inicio" (la home no tiene id inicio) → href="/".</li>
+<li>Terminología EN ia-local inconsistente ("On-prem AI" en nav vs "local AI" en página) → unificar "Local AI". Páginas legales sin OG tags: aceptable, solo si se van a compartir.</li>
+<li>assets/itranser-logo.jpg huérfano (todo usa el .png) — eliminable.</li>
+</ol>
+<h2>VERIFICADO CORRECTO — no tocar</h2>
+<ul>
+<li>JSON-LD: 17 bloques sintácticamente válidos, tipos correctos por página; FAQPage↔visible sincronizada en index y selfstorage ES/EN.</li>
+<li>hreflang recíproco + x-default (ES) correcto en las 22 páginas indexables; canonicals absolutos con dominio real; sitemap válido (21 URLs, excluye noindex de inmudata), robots.txt con Sitemap.</li>
+<li>Navegación ES↔EN: lang-switch correcto en todas las páginas; 0 enlaces internos rotos.</li>
+<li>Precio: único precio en todo el sitio es "desde 4.000 €"/€4,000, coherente en title/meta/OG/JSON-LD/hero/FAQ de ia-local ES+EN.</li>
+<li>Sin nombres de modelos de IA en HTML (hardware DGX Spark/Strix Halo sí, permitido). Sin testimonios ni clientes inventados.</li>
+<li>blog/ia-local-pymes cumple todas las reglas de contenido; legales ES/EN correctas en contenido básico (CIF/dirección = exigencia LSSI).</li>
+<li>Alt texts descriptivos en todas las imágenes; dimensiones razonables.</li>
+</ul>
+<h2>Cómo aplicar (cuando Aurelio dé el OK)</h2>
+<ul>
+<li>Un commit por bloque (reglas 1-2-3 / legal / formulario EN / SEO puntuales), así cada cambio es reversible con git revert individual.</li>
+<li>Los cambios de contenido con impacto SEO (hallazgos 1, 2, 11, 18) deben ir SIEMPRE acompañados de la sincronización de FAQPage JSON-LD y llms.txt en el mismo commit.</li>
+<li>No se prepararon parches HTML todavía: pendiente tu OK (sobre todo en 2 y 7, donde hay decisión de negocio: autorización de cliente y precios de terceros).</li>
+</ul>
+</main>
+</body>
+</html>
