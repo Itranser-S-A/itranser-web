@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Política de privacidad de LocalAI Studio (Android e iOS) — Itranser, Informática de Transportes y Servicios, S.A.U." />
+  <title>Política de Privacidad — LocalAI Studio | Itranser</title>
+  <link rel="canonical" href="https://www.itranser.com/localai-studio/privacidad.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a2540'/%3E%3Ctext x='50' y='58' font-size='54' text-anchor='middle' fill='%23ffffff' font-family='Arial, Helvetica, sans-serif'%3EI%3C/text%3E%3C/svg%3E">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+    :root {
+      --primary: #0891B2;
+      --primary-light: #22D3EE;
+      --secondary: #06B6D4;
+      --secondary-light: #67E8F9;
+      --accent: #0E7490;
+      --dark: #0B0D17;
+      --darker: #060810;
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --glass-bg: rgba(255,255,255,0.05);
+      --glass-border: rgba(255,255,255,0.1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--darker);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    .bg-mesh { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+    .bg-mesh .orb { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.4; animation: orbFloat 20s ease-in-out infinite; }
+    .bg-mesh .orb:nth-child(1) { width: 600px; height: 600px; top: -10%; left: -10%; background: radial-gradient(circle, rgba(8,145,178,0.5), transparent 70%); }
+    .bg-mesh .orb:nth-child(2) { width: 500px; height: 500px; top: 40%; right: -10%; background: radial-gradient(circle, rgba(6,182,212,0.4), transparent 70%); animation-delay: -7s; }
+    .bg-mesh .orb:nth-child(3) { width: 400px; height: 400px; bottom: -5%; left: 30%; background: radial-gradient(circle, rgba(244,63,94,0.25), transparent 70%); animation-delay: -14s; }
+    @keyframes orbFloat {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(60px, -40px) scale(1.1); }
+      66% { transform: translate(-30px, 50px) scale(0.95); }
+    }
+
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 100;
+      background: rgba(6,8,16,0.7);
+      backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid var(--glass-border);
+      padding: 0.9rem 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    nav .logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--text); }
+    nav .logo-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 1.1rem; color: #fff;
+    }
+    nav .logo span { font-weight: 700; font-size: 1.2rem; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; align-items: center; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+    nav a:hover { color: var(--primary-light); }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 0 2rem; }
+    main { padding-top: 120px; padding-bottom: 80px; position: relative; z-index: 1; }
+
+    .page-header { text-align: center; margin-bottom: 3rem; }
+    .page-header h1 {
+      font-size: clamp(2rem, 5vw, 3rem); font-weight: 800;
+      background: linear-gradient(135deg, var(--primary-light), var(--secondary-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      margin-bottom: 1rem;
+    }
+    .page-header p { color: var(--text-muted); font-size: 1.05rem; max-width: 640px; margin: 0 auto; }
+
+    .legal-card {
+      background: var(--glass-bg); border: 1px solid var(--glass-border);
+      border-radius: 20px; padding: 2.5rem; backdrop-filter: blur(12px);
+    }
+    .legal-card h2 {
+      font-size: 1.25rem; font-weight: 700; color: var(--secondary-light);
+      margin-top: 2rem; margin-bottom: 0.75rem;
+    }
+    .legal-card h2:first-child { margin-top: 0; }
+    .legal-card p, .legal-card ul { color: var(--text-muted); margin-bottom: 0.75rem; }
+    .legal-card ul { padding-left: 1.5rem; }
+    .legal-card li { margin-bottom: 0.4rem; }
+    .legal-card strong { color: var(--text); }
+    .legal-card a { color: var(--primary-light); text-decoration: none; }
+    .legal-card a:hover { text-decoration: underline; }
+
+    .summary-box {
+      background: rgba(8,145,178,0.12);
+      border: 1px solid rgba(34,211,238,0.3);
+      border-radius: 14px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 1.5rem;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center; padding: 2rem; border-top: 1px solid var(--glass-border);
+      color: var(--text-muted); font-size: 0.85rem; position: relative; z-index: 1;
+    }
+    footer a { color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    footer a:hover { color: var(--primary-light); }
+    footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin-bottom: 0.5rem; }
+
+    @media (max-width: 640px) {
+      nav ul { display: none; }
+      .legal-card { padding: 1.5rem; }
+      .container { padding: 0 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-mesh"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+
+  <nav>
+    <a class="logo" href="https://www.itranser.com">
+      <div class="logo-icon">I</div>
+      <span>Itranser</span>
+    </a>
+    <ul>
+      <li><a href="https://www.itranser.com#inicio">Inicio</a></li>
+      <li><a href="https://www.itranser.com/localai-studio/">LocalAI Studio</a></li>
+      <li><a href="https://www.itranser.com/localai-studio/soporte.html">Soporte</a></li>
+      <li><a href="https://www.itranser.com/contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Política de Privacidad — LocalAI Studio</h1>
+        <p>Aplicable a las aplicaciones móviles <strong style="color:var(--text)">LocalAI Studio</strong> para Android (<code style="color:var(--secondary-light)">com.itranser.localaistudio</code>) e iPhone (<code style="color:var(--secondary-light)">com.itranser.localaistudio</code>). Última actualización: 28 de diciembre de 2026.</p>
+      </div>
+
+      <div class="legal-card">
+        <div class="summary-box">
+          <strong>Resumen:</strong> LocalAI Studio ejecuta todos los modelos de inteligencia artificial (texto, imagen, música y vídeo) <strong>100 % en local dentro de tu dispositivo</strong>. Itranser no recibe, no almacena, no analiza ni utiliza tus conversaciones, prompts, imágenes, audios o archivos para entrenar ningún modelo.
+        </div>
+
+        <h2>1. Responsable del tratamiento</h2>
+        <p>El responsable de la aplicación es <strong>Itranser, Informática de Transportes y Servicios, S.A.U.</strong>, con domicilio en Tierra de Barros 2, Coslada (Madrid), España. Puedes contactarnos en <a href="mailto:desarrollo@itranser.com">desarrollo@itranser.com</a> o <a href="mailto:aherranz@its.es">aherranz@its.es</a>.</p>
+
+        <h2>2. Ejecución 100 % local (On-Device AI)</h2>
+        <p>Toda la inferencia de inteligencia artificial se realiza exclusivamente en la CPU, GPU y memoria RAM de tu teléfono móvil mediante motores nativos locales (<code>llama.cpp</code>, <code>stable-diffusion.cpp</code> y ONNX Runtime):</p>
+        <ul>
+          <li>Tus <strong>prompts, historiales de chat, imágenes generadas, pistas de audio y vídeos</strong> se guardan únicamente en el almacenamiento privado de la app dentro de tu dispositivo.</li>
+          <li>Una vez descargado un modelo, la aplicación funciona completamente <strong>sin conexión a internet</strong> (modo avión).</li>
+          <li>Itranser <strong>no opera servidores en la nube</strong> para procesar tus solicitudes de IA.</li>
+        </ul>
+
+        <h2>3. Conexiones de red a proveedores externos de modelos</h2>
+        <p>La aplicación solo utiliza conexión a internet cuando tú decides explorar el catálogo o descargar pesos de modelos desde repositorios públicos de terceros:</p>
+        <ul>
+          <li><strong>Hugging Face</strong> (<code>huggingface.co</code>)</li>
+          <li><strong>Ollama Registry</strong> (<code>registry.ollama.ai</code>)</li>
+          <li><strong>ModelScope</strong> (<code>modelscope.cn</code>)</li>
+          <li><strong>Civitai</strong> (<code>civitai.com</code>, disponible únicamente en ediciones compatibles fuera de tiendas con restricciones)</li>
+          <li><strong>URL directa</strong> introducida manualmente por el usuario</li>
+        </ul>
+        <p>Esas solicitudes salen directamente de tu dispositivo hacia dichos proveedores (no pasan por servidores de Itranser) y quedan sujetas a sus respectivas políticas de privacidad y licencias de modelo.</p>
+
+        <h2>4. Credenciales opcionales cifradas en el dispositivo</h2>
+        <p>LocalAI Studio <strong>no requiere cuenta ni registro</strong>. Si decides introducir voluntariamente un token de acceso personal (por ejemplo, de Hugging Face o ModelScope) para descargar modelos con licencia:</p>
+        <ul>
+          <li>El token se cifra y almacena localmente mediante <strong>Android Keystore (AES-256-GCM)</strong> en Android o <strong>iOS Keychain</strong> en iPhone.</li>
+          <li>Solo se envía directamente al proveedor correspondiente (cabecera <code>Authorization</code>) para autenticar tus descargas o verificar tu cuenta cuando pulsas el botón de verificación.</li>
+          <li>Nunca se transmite a Itranser ni se incluye en copias de seguridad en la nube (<code>allowBackup="false"</code> en Android e <code>isExcludedFromBackup = true</code> para los pesos en iOS).</li>
+        </ul>
+
+        <h2>5. Permisos del dispositivo</h2>
+        <ul>
+          <li><strong>Micrófono y Reconocimiento de voz:</strong> se solicitan únicamente si pulsas el icono de micrófono para dictar un mensaje en el chat local.</li>
+          <li><strong>Fotos / Galería / Almacenamiento multimedia:</strong> solo se utilizan cuando eliges manualmente una imagen inicial para edición (<code>img2img</code>) o cuando pulsas guardar una imagen, audio o vídeo generado en tu galería.</li>
+          <li><strong>Notificaciones y servicio en primer plano (Android):</strong> se emplean únicamente para mostrar el progreso y evitar que Android interrumpa descargas grandes o tareas locales de generación.</li>
+        </ul>
+
+        <h2>6. Contenido generado por IA y mecanismo de reporte</h2>
+        <p>Las salidas de texto, imagen, música o vídeo son generadas por modelos locales de código abierto descargados en tu dispositivo y pueden contener errores o resultados inesperados. Las ediciones publicadas en Google Play y App Store incluyen:</p>
+        <ul>
+          <li>Filtrado de modelos no aptos para todos los públicos y controles locales de seguridad sobre los prompts.</li>
+          <li>Un <strong>mecanismo integrado dentro de la aplicación</strong> (icono de bandera en cada respuesta o creación) para reportar y eliminar al instante contenido inapropiado. Los reportes se registran localmente en tu dispositivo y puedes enviarnos cualquier incidencia o consulta adicional a <a href="mailto:desarrollo@itranser.com">desarrollo@itranser.com</a>.</li>
+        </ul>
+
+        <h2>7. Analítica, publicidad y rastreo</h2>
+        <p>LocalAI Studio <strong>no contiene anuncios</strong>, <strong>no integra SDKs de analítica o seguimiento</strong>, <strong>no recopila identificadores publicitarios</strong> (AAID / IDFA) y <strong>no vende ni comparte datos personales</strong> con terceros.</p>
+
+        <h2>8. Derechos RGPD / LOPDGDD</h2>
+        <p>Para cualquier consulta o solicitud relacionada con el tratamiento de datos (acceso, rectificación, supresión, oposición, limitación o portabilidad), si nos escribes por correo electrónico a <a href="mailto:desarrollo@itranser.com">desarrollo@itranser.com</a> o <a href="mailto:aherranz@its.es">aherranz@its.es</a>, trataremos tus datos de contacto únicamente para responderte. También puedes borrar en cualquier momento todos los datos locales de la aplicación desde sus ajustes o desinstalándola. Asimismo, tienes derecho a reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>).</p>
+
+        <h2>9. Cambios en esta política</h2>
+        <p>Podemos actualizar esta página si la aplicación incorpora nuevas funciones o para adaptarnos a requisitos legales o de las tiendas de aplicaciones. La fecha de última actualización se muestra siempre en la parte superior.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="/localai-studio/">LocalAI Studio</a>
+      <a href="/localai-studio/soporte.html">Soporte</a>
+      <a href="/politica-privacidad.html">Privacidad General</a>
+      <a href="/politica-cookies.html">Política de Cookies</a>
+      <a href="/aviso-legal.html">Aviso Legal</a>
+    </div>
+    <p>© 2026 Itranser — Informática de Transportes y Servicios, S.A.U. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
