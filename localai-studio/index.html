@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="LocalAI Studio — Inteligencia artificial 100 % en local y offline para Android e iPhone. Desarrollado por Itranser." />
+  <title>LocalAI Studio — IA local y privada para Android e iPhone | Itranser</title>
+  <link rel="canonical" href="https://www.itranser.com/localai-studio/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a2540'/%3E%3Ctext x='50' y='58' font-size='54' text-anchor='middle' fill='%23ffffff' font-family='Arial, Helvetica, sans-serif'%3EI%3C/text%3E%3C/svg%3E">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+    :root {
+      --primary: #0891B2;
+      --primary-light: #22D3EE;
+      --secondary: #06B6D4;
+      --secondary-light: #67E8F9;
+      --accent: #0E7490;
+      --dark: #0B0D17;
+      --darker: #060810;
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --glass-bg: rgba(255,255,255,0.05);
+      --glass-border: rgba(255,255,255,0.1);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--darker);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    .bg-mesh { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
+    .bg-mesh .orb { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.4; animation: orbFloat 20s ease-in-out infinite; }
+    .bg-mesh .orb:nth-child(1) { width: 600px; height: 600px; top: -10%; left: -10%; background: radial-gradient(circle, rgba(8,145,178,0.5), transparent 70%); }
+    .bg-mesh .orb:nth-child(2) { width: 500px; height: 500px; top: 40%; right: -10%; background: radial-gradient(circle, rgba(6,182,212,0.4), transparent 70%); animation-delay: -7s; }
+    .bg-mesh .orb:nth-child(3) { width: 400px; height: 400px; bottom: -5%; left: 30%; background: radial-gradient(circle, rgba(96,165,250,0.3), transparent 70%); animation-delay: -14s; }
+    @keyframes orbFloat {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(60px, -40px) scale(1.1); }
+      66% { transform: translate(-30px, 50px) scale(0.95); }
+    }
+
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 100;
+      background: rgba(6,8,16,0.7);
+      backdrop-filter: blur(24px) saturate(180%);
+      border-bottom: 1px solid var(--glass-border);
+      padding: 0.9rem 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    nav .logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--text); }
+    nav .logo-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 1.1rem; color: #fff;
+    }
+    nav .logo span { font-weight: 700; font-size: 1.2rem; }
+    nav ul { list-style: none; display: flex; gap: 1.5rem; align-items: center; }
+    nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+    nav a:hover { color: var(--primary-light); }
+
+    .container { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
+    main { padding-top: 120px; padding-bottom: 80px; position: relative; z-index: 1; }
+
+    .page-header { text-align: center; margin-bottom: 3rem; }
+    .badge {
+      display: inline-block; padding: 0.3rem 0.9rem; border-radius: 999px;
+      background: rgba(8,145,178,0.18); border: 1px solid rgba(34,211,238,0.35);
+      color: var(--secondary-light); font-size: 0.8rem; font-weight: 600; margin-bottom: 1rem;
+    }
+    .page-header h1 {
+      font-size: clamp(2.1rem, 5vw, 3.2rem); font-weight: 800;
+      background: linear-gradient(135deg, var(--primary-light), var(--secondary-light));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      margin-bottom: 1rem;
+    }
+    .page-header p { color: var(--text-muted); font-size: 1.08rem; max-width: 640px; margin: 0 auto; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--glass-bg); border: 1px solid var(--glass-border);
+      border-radius: 20px; padding: 1.75rem; backdrop-filter: blur(12px);
+    }
+    .card h2 { font-size: 1.15rem; font-weight: 700; color: var(--secondary-light); margin-bottom: 0.6rem; }
+    .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.8rem 1.5rem; border-radius: 12px; text-decoration: none;
+      font-weight: 600; font-size: 0.95rem; transition: transform 0.15s, background 0.2s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; }
+    .btn-secondary { background: var(--glass-bg); border: 1px solid var(--glass-border); color: var(--text); }
+
+    footer {
+      text-align: center; padding: 2rem; border-top: 1px solid var(--glass-border);
+      color: var(--text-muted); font-size: 0.85rem; position: relative; z-index: 1;
+    }
+    footer a { color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    footer a:hover { color: var(--primary-light); }
+    footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin-bottom: 0.5rem; }
+
+    @media (max-width: 640px) {
+      nav ul { display: none; }
+      .card { padding: 1.35rem; }
+      .container { padding: 0 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-mesh"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+
+  <nav>
+    <a class="logo" href="https://www.itranser.com">
+      <div class="logo-icon">I</div>
+      <span>Itranser</span>
+    </a>
+    <ul>
+      <li><a href="https://www.itranser.com#inicio">Inicio</a></li>
+      <li><a href="https://www.itranser.com/localai-studio/">LocalAI Studio</a></li>
+      <li><a href="https://www.itranser.com/localai-studio/soporte.html">Soporte</a></li>
+      <li><a href="https://www.itranser.com/localai-studio/privacidad.html">Privacidad</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <span class="badge">Android · iPhone · 100 % Local</span>
+        <h1>LocalAI Studio</h1>
+        <p>Descubra, descargue y ejecute modelos de inteligencia artificial directamente en su teléfono móvil, sin servidores en la nube y con total privacidad.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Chat de texto (LLM)</h2>
+          <p>Conversaciones fluidas en streaming con <strong>llama.cpp</strong>, dictado por voz, lectura en voz alta e historial almacenado únicamente en su dispositivo.</p>
+        </div>
+        <div class="card">
+          <h2>Generación de imágenes</h2>
+          <p>Cree y edite imágenes (<code>txt2img</code> e <code>img2img</code>) con aceleración gráfica nativa (Vulkan en Android, Metal en iPhone) y respaldo automático a CPU.</p>
+        </div>
+        <div class="card">
+          <h2>Música local</h2>
+          <p>Genere pistas musicales de 32 kHz con <strong>MusicGen-Small</strong> en ejecución secuencial optimizada para memoria RAM mediante ONNX Runtime.</p>
+        </div>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <h2>Privacidad y transparencia por diseño</h2>
+        <p style="max-width:680px;margin:0 auto;">LocalAI Studio no envía sus prompts, chats, imágenes ni audios a servidores de Itranser. La aplicación perfila la memoria RAM de su móvil para mostrar únicamente modelos compatibles y evitar cierres inesperados.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/localai-studio/privacidad.html">Política de Privacidad</a>
+          <a class="btn btn-secondary" href="/localai-studio/soporte.html">Soporte y Preguntas Frecuentes</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="/localai-studio/privacidad.html">Privacidad de LocalAI Studio</a>
+      <a href="/localai-studio/soporte.html">Soporte</a>
+      <a href="/politica-privacidad.html">Privacidad General</a>
+      <a href="/aviso-legal.html">Aviso Legal</a>
+    </div>
+    <p>© 2026 Itranser — Informática de Transportes y Servicios, S.A.U. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
