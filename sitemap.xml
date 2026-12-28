@@ -127,6 +127,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.itranser.com/localai-studio/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.itranser.com/localai-studio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itranser.com/en/localai-studio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itranser.com/localai-studio/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.itranser.com/en/localai-studio/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.itranser.com/localai-studio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.itranser.com/en/localai-studio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.itranser.com/localai-studio/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.itranser.com/politica-privacidad.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.itranser.com/politica-privacidad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.itranser.com/en/privacy-policy.html"/>

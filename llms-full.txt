@@ -63,12 +63,23 @@ URLs: https://www.itranser.com/glup-glup/ (ES) · https://www.itranser.com/en/gl
 
 Mobile app (Flutter) for Android and iOS with 8 party/drinking game modes: Turbo Drink (fast drink/pass rounds), Never Have I Ever (Yo Nunca), Couples (Pareja), Roulette (Ruleta), Truth or Dare (Verdad o Reto), Abusón (rule-setting mode), Most Likely To (¿Quién es más probable?), Impostor. Free download: https://onelink.to/btetzg.
 
+## Product: LocalAI Studio (on-device AI mobile app)
+
+- What it is: LocalAI Studio, a mobile app by Itranser that runs AI models 100 % locally and offline on the phone (Android and iPhone). Coming soon to Google Play and the App Store; not publicly available yet.
+- What it does: chat with open text models (streaming responses, voice dictation and read-aloud), local image generation and editing with GPU acceleration and CPU fallback, and local music generation.
+- Fits your phone: profiles the device (RAM) and shows only the models that fit; manages memory to avoid crashes.
+- Models: downloaded once over Wi-Fi from public catalogues or imported manually; afterwards everything works offline.
+- Privacy: no prompts, chats, images or audio are sent to Itranser servers; local accounts, encrypted on the device.
+- Pages: https://www.itranser.com/localai-studio/ (ES) · https://www.itranser.com/en/localai-studio/ (EN) · Privacy policy: https://www.itranser.com/localai-studio/privacidad.html · Support FAQ: https://www.itranser.com/localai-studio/soporte.html
+- Pricing: not published on this site; do not state a price or that the app is free.
+
 ## Site structure
 
 - / (ES home) · /en/ (EN home)
 - /selfstorage/ · /en/selfstorage/ — SelfStorage product pages (with FAQ)
 - /inmudata/ · /en/inmudata/ — Inmudata product pages
 - /glup-glup/ · /en/glup-glup/ — Glup-Glup product pages
+- /localai-studio/ · /en/localai-studio/ — LocalAI Studio app pages (app privacy policy and support FAQ under /localai-studio/privacidad.html and /localai-studio/soporte.html)
 - /politica-privacidad.html · /en/privacy-policy.html — privacy policy (Spanish original is the binding version)
 - /aviso-legal.html · /en/legal-notice.html — legal notice (Spanish original is the binding version)
 - /sitemap.xml · /robots.txt · /llms.txt · /llms-full.txt
