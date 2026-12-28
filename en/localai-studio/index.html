@@ -227,8 +227,11 @@
     @media (max-width: 860px) {
       .shots-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
-    @media (max-width: 640px) {
+    /* El menú EN es más largo («Support (en español)»): se recoge antes para no partirse en dos filas */
+    @media (max-width: 760px) {
       nav ul { display: none; }
+    }
+    @media (max-width: 640px) {
       .card { padding: 1.35rem; }
       .container { padding: 0 1rem; }
     }
