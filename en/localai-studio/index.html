@@ -146,10 +146,11 @@
     }
     @keyframes soonPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
 
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+    /* Tres columnas sólo cuando el título más largo («Generación de imágenes», ~223 px) cabe en una línea (contenedor de 900 px → 265 px por tarjeta) */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(264px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
     .card {
       background: var(--glass-bg); border: 1px solid var(--glass-border);
-      border-radius: 20px; padding: 1.75rem; backdrop-filter: blur(12px);
+      border-radius: 20px; padding: 1.75rem 1.1rem; backdrop-filter: blur(12px);
     }
     .card h2 { font-size: 1.15rem; font-weight: 700; color: var(--secondary-light); margin-bottom: 0.6rem; }
     .card p { color: var(--text-muted); font-size: 0.95rem; }
