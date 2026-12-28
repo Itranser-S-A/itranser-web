@@ -6,7 +6,9 @@
   <meta name="description" content="Política de privacidad de LocalAI Studio (Android e iOS) — Itranser, Informática de Transportes y Servicios, S.A.U." />
   <title>Política de Privacidad — LocalAI Studio | Itranser</title>
   <link rel="canonical" href="https://www.itranser.com/localai-studio/privacidad.html" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a2540'/%3E%3Ctext x='50' y='58' font-size='54' text-anchor='middle' fill='%23ffffff' font-family='Arial, Helvetica, sans-serif'%3EI%3C/text%3E%3C/svg%3E">
+  <meta name="google-site-verification" content="KlR23RMetZ2zNegHn8a3h_UUD_3PLDxKa7RjBF82U0Q" />
+  <link rel="icon" type="image/png" href="/localai-studio/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/localai-studio/img/icon-180.png">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
@@ -212,5 +214,29 @@
     </div>
     <p>© 2026 Itranser — Informática de Transportes y Servicios, S.A.U. Todos los derechos reservados.</p>
   </footer>
+<!-- Cookie consent banner (RGPD) -->
+<div id="cookie-banner" role="region" aria-label="Aviso de cookies" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#13132A;box-shadow:0 -4px 24px rgba(0,0,0,.35);padding:14px 20px;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+    <p style="flex:1;min-width:240px;margin:0;font-size:.85rem;line-height:1.5;color:#F0E8FF;">🍪 Utilizamos exclusivamente cookies y almacenamiento local de carácter técnico (guardar tu elección sobre este aviso). No usamos cookies de seguimiento, analítica ni publicidad. <a href="/politica-cookies.html" style="color:#C4B5FD;text-decoration:underline;">Más información</a></p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button type="button" id="cookie-accept" style="background:#0891B2;color:#fff;border:none;padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Aceptar</button>
+      <button type="button" id="cookie-reject" style="background:transparent;color:#94A3B8;border:1px solid rgba(148,163,184,.5);padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Rechazar</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('cookie-banner');
+  function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  if (!stored('cookieConsent') && !stored('cookies_accepted')) { b.style.display = 'block'; }
+  function decide(v) {
+    try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+    b.style.display = 'none';
+  }
+  document.getElementById('cookie-accept').addEventListener('click', function () { decide('accepted'); });
+  document.getElementById('cookie-reject').addEventListener('click', function () { decide('rejected'); });
+})();
+</script>
+
 </body>
 </html>
