@@ -1,12 +1,45 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <meta name="google-site-verification" content="KlR23RMetZ2zNegHn8a3h_UUD_3PLDxKa7RjBF82U0Q" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="LocalAI Studio — Inteligencia artificial 100 % en local y offline para Android e iPhone. Desarrollado por Itranser." />
   <title>LocalAI Studio — IA local y privada para Android e iPhone | Itranser</title>
   <link rel="canonical" href="https://www.itranser.com/localai-studio/" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a2540'/%3E%3Ctext x='50' y='58' font-size='54' text-anchor='middle' fill='%23ffffff' font-family='Arial, Helvetica, sans-serif'%3EI%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" hreflang="es" href="https://www.itranser.com/localai-studio/" />
+  <link rel="alternate" hreflang="en" href="https://www.itranser.com/en/localai-studio/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.itranser.com/localai-studio/" />
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Itranser">
+  <meta property="og:title" content="LocalAI Studio — IA local y privada para Android e iPhone | Itranser">
+  <meta property="og:description" content="LocalAI Studio — Inteligencia artificial 100 % en local y offline para Android e iPhone. Desarrollado por Itranser.">
+  <meta property="og:url" content="https://www.itranser.com/localai-studio/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://www.itranser.com/localai-studio/img/feature-1024x500.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LocalAI Studio — IA local y privada para Android e iPhone | Itranser">
+  <meta name="twitter:description" content="LocalAI Studio — Inteligencia artificial 100 % en local y offline para Android e iPhone. Desarrollado por Itranser.">
+  <meta name="twitter:image" content="https://www.itranser.com/localai-studio/img/feature-1024x500.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "LocalAI Studio",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Android, iOS",
+    "url": "https://www.itranser.com/localai-studio/",
+    "image": "https://www.itranser.com/localai-studio/img/feature-1024x500.png",
+    "description": "LocalAI Studio — Inteligencia artificial 100 % en local y offline para Android e iPhone. Desarrollado por Itranser.",
+    "inLanguage": "es",
+    "author": { "@type": "Organization", "name": "Itranser — Informática de Transportes y Servicios, S.A.U.", "url": "https://www.itranser.com/" },
+    "publisher": { "@type": "Organization", "name": "Itranser — Informática de Transportes y Servicios, S.A.U.", "url": "https://www.itranser.com/" }
+  }
+  </script>
+  <link rel="icon" type="image/png" href="/localai-studio/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/localai-studio/img/icon-180.png">
+  <script>document.documentElement.classList.add('js');</script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
@@ -66,6 +99,20 @@
     nav a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
     nav a:hover { color: var(--primary-light); }
 
+    /* Selector de idioma */
+    nav .nav-right { display: flex; align-items: center; gap: 1.25rem; min-width: 0; }
+    nav .lang-switch {
+      display: inline-flex; align-items: center; flex-shrink: 0;
+      background: var(--glass-bg);
+      border: 1px solid rgba(34,211,238,0.35);
+      border-radius: 999px; overflow: hidden;
+      font-size: 0.75rem; font-weight: 700;
+    }
+    nav .lang-switch span, nav .lang-switch a { padding: 0.22rem 0.7rem; letter-spacing: 0.5px; }
+    nav .lang-switch span { color: var(--secondary-light); background: rgba(8,145,178,0.3); }
+    nav .lang-switch a { color: var(--text-muted); text-decoration: none; transition: color 0.2s, background 0.2s; }
+    nav .lang-switch a:hover { color: var(--text); background: rgba(255,255,255,0.08); }
+
     .container { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
     main { padding-top: 120px; padding-bottom: 80px; position: relative; z-index: 1; }
 
@@ -83,6 +130,22 @@
     }
     .page-header p { color: var(--text-muted); font-size: 1.08rem; max-width: 640px; margin: 0 auto; }
 
+    /* Aviso de disponibilidad: mismas píldoras, misma fila */
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
+    .badges .badge { margin-bottom: 0; }
+    .badge-soon {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.3rem 0.9rem; border-radius: 999px;
+      background: var(--glass-bg); border: 1px solid var(--glass-border);
+      color: var(--text); font-size: 0.8rem; font-weight: 600;
+    }
+    .badge-soon::before {
+      content: ''; flex-shrink: 0; width: 0.5rem; height: 0.5rem; border-radius: 50%;
+      background: var(--primary-light); box-shadow: 0 0 0 3px rgba(34,211,238,0.2);
+      animation: soonPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes soonPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
     .card {
       background: var(--glass-bg); border: 1px solid var(--glass-border);
@@ -90,6 +153,38 @@
     }
     .card h2 { font-size: 1.15rem; font-weight: 700; color: var(--secondary-light); margin-bottom: 0.6rem; }
     .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    /* Capturas */
+    .shots { margin: 3rem 0 2rem; }
+    .shots-head { text-align: center; max-width: 640px; margin: 0 auto 2rem; }
+    .shots-head h2 { font-size: clamp(1.5rem, 3.2vw, 1.9rem); font-weight: 800; color: var(--text); margin-bottom: 0.5rem; }
+    .shots-head p { color: var(--text-muted); font-size: 0.98rem; }
+    .shots-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+    .shot {
+      padding: 0.7rem 0.7rem 1.15rem; border-radius: 20px;
+      background: var(--glass-bg); border: 1px solid var(--glass-border);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .shot:hover, .shot:focus-within {
+      transform: translateY(-4px);
+      border-color: rgba(34,211,238,0.45);
+      box-shadow: 0 18px 48px rgba(0,0,0,0.35), 0 0 40px rgba(8,145,178,0.18);
+    }
+    .shot img {
+      display: block; width: 100%; height: auto; aspect-ratio: 9 / 16;
+      border-radius: 12px; background: var(--dark);
+    }
+    .shot figcaption { padding: 0.9rem 0.35rem 0; }
+    .shot figcaption h3 { font-size: 1rem; font-weight: 700; color: var(--text); line-height: 1.35; margin-bottom: 0.3rem; }
+    .shot figcaption p { color: var(--text-muted); font-size: 0.875rem; line-height: 1.55; }
+    /* Aparición al hacer scroll (solo si hay JS; se desactiva con «reducir movimiento») */
+    .js .shot:not(.visible) { opacity: 0; }
+    .js .shot.visible { animation: shotIn 0.6s ease backwards; animation-delay: calc(var(--i, 0) * 90ms); }
+    .shots-grid .shot:nth-child(2) { --i: 1; }
+    .shots-grid .shot:nth-child(3) { --i: 2; }
+    .shots-grid .shot:nth-child(4) { --i: 3; }
+    @keyframes shotIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
 
     .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
     .btn {
@@ -101,6 +196,11 @@
     .btn-primary { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; }
     .btn-secondary { background: var(--glass-bg); border: 1px solid var(--glass-border); color: var(--text); }
 
+    /* Enlace a la IA local de empresa (una línea, sin CTA comercial) */
+    .cross-link { margin: 2.25rem auto 0; max-width: 640px; text-align: center; color: var(--text-muted); font-size: 0.98rem; }
+    .cross-link a { color: var(--secondary-light); text-decoration: none; font-weight: 600; }
+    .cross-link a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
     footer {
       text-align: center; padding: 2rem; border-top: 1px solid var(--glass-border);
       color: var(--text-muted); font-size: 0.85rem; position: relative; z-index: 1;
@@ -109,14 +209,43 @@
     footer a:hover { color: var(--primary-light); }
     footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin-bottom: 0.5rem; }
 
+    /* Accesibilidad */
+    .skip-link {
+      position: absolute; left: 1rem; top: -100px; z-index: 200;
+      padding: 0.6rem 1rem; border-radius: 10px;
+      background: var(--primary); color: #fff; font-weight: 600; text-decoration: none;
+    }
+    .skip-link:focus { top: 1rem; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--secondary-light); outline-offset: 3px; }
+    #cookie-banner button:focus-visible { outline-offset: 2px; }
+
+    @media (max-width: 900px) {
+      nav { padding: 0.9rem 1.25rem; }
+      nav ul { gap: 1rem; }
+    }
+    @media (max-width: 860px) {
+      .shots-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 640px) {
       nav ul { display: none; }
       .card { padding: 1.35rem; }
       .container { padding: 0 1rem; }
     }
+    @media (max-width: 520px) {
+      .shots-grid { grid-template-columns: minmax(0, 1fr); }
+      .shot { width: 100%; max-width: 340px; margin: 0 auto; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .bg-mesh .orb, .badge-soon::before { animation: none; }
+      .js .shot:not(.visible) { opacity: 1; }
+      .js .shot.visible { animation: none; }
+      .shot, .shot:hover, .btn:hover { transition: none; transform: none; }
+    }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
   <div class="bg-mesh"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
 
   <nav>
@@ -124,18 +253,27 @@
       <div class="logo-icon">I</div>
       <span>Itranser</span>
     </a>
-    <ul>
-      <li><a href="https://www.itranser.com#inicio">Inicio</a></li>
-      <li><a href="https://www.itranser.com/localai-studio/">LocalAI Studio</a></li>
-      <li><a href="https://www.itranser.com/localai-studio/soporte.html">Soporte</a></li>
-      <li><a href="https://www.itranser.com/localai-studio/privacidad.html">Privacidad</a></li>
-    </ul>
+    <div class="nav-right">
+      <ul>
+        <li><a href="https://www.itranser.com#inicio">Inicio</a></li>
+        <li><a href="https://www.itranser.com/localai-studio/" aria-current="page">LocalAI Studio</a></li>
+        <li><a href="https://www.itranser.com/localai-studio/soporte.html">Soporte</a></li>
+        <li><a href="https://www.itranser.com/localai-studio/privacidad.html">Privacidad</a></li>
+      </ul>
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <span aria-current="true">ES</span>
+        <a href="/en/localai-studio/" hreflang="en" lang="en" rel="alternate">EN</a>
+      </div>
+    </div>
   </nav>
 
-  <main>
+  <main id="main">
     <div class="container">
       <div class="page-header">
-        <span class="badge">Android · iPhone · 100 % Local</span>
+        <div class="badges">
+          <span class="badge">Android · iPhone · 100 % Local</span>
+          <span class="badge-soon">Próximamente en Google Play y App Store</span>
+        </div>
         <h1>LocalAI Studio</h1>
         <p>Descubra, descargue y ejecute modelos de inteligencia artificial directamente en su teléfono móvil, sin servidores en la nube y con total privacidad.</p>
       </div>
@@ -155,6 +293,43 @@
         </div>
       </div>
 
+      <section class="shots" id="gallery" aria-labelledby="gallery-title">
+        <div class="shots-head">
+          <h2 id="gallery-title">Así es LocalAI Studio por dentro</h2>
+          <p>Cuatro pantallas de la app: conversación, creación, catálogo de modelos y arranque.</p>
+        </div>
+        <div class="shots-grid">
+          <figure class="shot">
+            <img src="img/screenshot-chat.webp" alt="Captura de LocalAI Studio en Android: pantalla de chat con una respuesta generada en el propio teléfono." loading="lazy" decoding="async" width="720" height="1280">
+            <figcaption>
+              <h3>Chat IA 100 % sin internet</h3>
+              <p>Respuestas instantáneas en local: en el campo, en el avión o sin cobertura.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/screenshot-imagenes.webp" alt="Captura de LocalAI Studio en Android: pantalla de creación con una imagen generándose en el dispositivo y la galería de imágenes creadas." loading="lazy" decoding="async" width="720" height="1280">
+            <figcaption>
+              <h3>Genera imágenes en tu móvil</h3>
+              <p>Cada imagen se crea en el propio dispositivo, con aceleración gráfica cuando el móvil la tiene.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/screenshot-modelos.webp" alt="Captura de LocalAI Studio en Android: catálogo de modelos con el tamaño de cada descarga y si cabe en la memoria del teléfono." loading="lazy" decoding="async" width="720" height="1280">
+            <figcaption>
+              <h3>Descarga modelos por Wi-Fi</h3>
+              <p>Elige modelos abiertos de texto, imagen y música, descárgalos una vez y úsalos sin conexión.</p>
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/screenshot-bienvenida.webp" alt="Captura de LocalAI Studio en Android: pantalla de inicio del chat con sugerencias rápidas y el campo para escribir o dictar." loading="lazy" decoding="async" width="720" height="1280">
+            <figcaption>
+              <h3>Tu IA siempre disponible</h3>
+              <p>El modelo se carga al preguntar y la app libera memoria al terminar.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
       <div class="card" style="text-align:center;">
         <h2>Privacidad y transparencia por diseño</h2>
         <p style="max-width:680px;margin:0 auto;">LocalAI Studio no envía sus prompts, chats, imágenes ni audios a servidores de Itranser. La aplicación perfila la memoria RAM de su móvil para mostrar únicamente modelos compatibles y evitar cierres inesperados.</p>
@@ -163,6 +338,8 @@
           <a class="btn btn-secondary" href="/localai-studio/soporte.html">Soporte y Preguntas Frecuentes</a>
         </div>
       </div>
+
+      <p class="cross-link">¿Buscas IA local para tu empresa? <a href="/ia-local/">Conoce el servicio de IA local de Itranser →</a></p>
     </div>
   </main>
 
@@ -171,9 +348,52 @@
       <a href="/localai-studio/privacidad.html">Privacidad de LocalAI Studio</a>
       <a href="/localai-studio/soporte.html">Soporte</a>
       <a href="/politica-privacidad.html">Privacidad General</a>
+      <a href="/politica-cookies.html">Cookies</a>
       <a href="/aviso-legal.html">Aviso Legal</a>
     </div>
     <p>© 2026 Itranser — Informática de Transportes y Servicios, S.A.U. Todos los derechos reservados.</p>
   </footer>
+
+<script>
+// Aparición de las capturas al hacer scroll
+(function () {
+  var shots = document.querySelectorAll('.shot');
+  if (!('IntersectionObserver' in window)) {
+    shots.forEach(function (s) { s.classList.add('visible'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  shots.forEach(function (s) { io.observe(s); });
+})();
+</script>
+
+<!-- Cookie consent banner (RGPD) -->
+<div id="cookie-banner" role="region" aria-label="Aviso de cookies" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#13132A;box-shadow:0 -4px 24px rgba(0,0,0,.35);padding:14px 20px;">
+  <div style="max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+    <p style="flex:1;min-width:240px;margin:0;font-size:.85rem;line-height:1.5;color:#F0E8FF;">🍪 Utilizamos exclusivamente cookies y almacenamiento local de carácter técnico (guardar tu elección sobre este aviso). No usamos cookies de seguimiento, analítica ni publicidad. <a href="/politica-cookies.html" style="color:#C4B5FD;text-decoration:underline;">Más información</a></p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button type="button" id="cookie-accept" style="background:#0891B2;color:#fff;border:none;padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Aceptar</button>
+      <button type="button" id="cookie-reject" style="background:transparent;color:#94A3B8;border:1px solid rgba(148,163,184,.5);padding:9px 20px;border-radius:6px;cursor:pointer;font-size:.85rem;font-weight:600;white-space:nowrap;">Rechazar</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('cookie-banner');
+  function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  if (!stored('cookieConsent') && !stored('cookies_accepted')) { b.style.display = 'block'; }
+  function decide(v) {
+    try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+    b.style.display = 'none';
+  }
+  document.getElementById('cookie-accept').addEventListener('click', function () { decide('accepted'); });
+  document.getElementById('cookie-reject').addEventListener('click', function () { decide('rejected'); });
+})();
+</script>
+
 </body>
 </html>
